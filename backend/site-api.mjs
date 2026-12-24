@@ -70,6 +70,11 @@ export async function handleContact(request, env) {
 }
 
 export async function handleEvents(request, env) {
+  // A missing event database is a failure, not silence: the worker answers
+  // honestly (503) so the gap is observable, instead of acknowledging an
+  // event nothing stored (this run's finding: the deployed Worker had no D1
+  // binding and every page_view answered 202 ok while losing the row).
+  if (typeof env.DB?.prepare !== "function") return json(503, { ok: false, error: "db_unavailable" });
   let body;
   try {
     body = await request.json();
@@ -87,13 +92,11 @@ export async function handleEvents(request, env) {
     if (["string", "number", "boolean"].includes(typeof value)) safe[key] = typeof value === "string" ? clean(value, 200) : value;
   }
   if (env.SHIPSITE_EVENT_VERSION) safe.site_version_id = env.SHIPSITE_EVENT_VERSION;
-  if (typeof env.DB?.prepare === "function") {
-    try {
-      await env.DB.prepare("INSERT INTO shipsite_events (name, path, props, created_at) VALUES (?, ?, ?, ?)")
-        .bind(name, path, JSON.stringify(safe), new Date().toISOString()).run();
-    } catch (error) {
-      console.warn(`event-store-failed: ${error?.message ?? error}`);
-    }
+  try {
+    await env.DB.prepare("INSERT INTO shipsite_events (name, path, props, created_at) VALUES (?, ?, ?, ?)")
+      .bind(name, path, JSON.stringify(safe), new Date().toISOString()).run();
+  } catch (error) {
+    return json(503, { ok: false, error: "store_failed" });
   }
   return json(202, { ok: true });
 }
