@@ -32,7 +32,7 @@
     {
       "id": "how-time-is-worked-out",
       "title": "How the time is worked out",
-      "body": "Time in seconds = words ÷ speaking speed × 60, the same formula other timers publish. Speaking speed is your words per minute (WPM). The timer runs as you type and edit — there is no separate submit — and draws the total as a bar against a mark at your target, with a smaller bar for each part, so you can see whether the hook, the demo or the CTA is the one to cut.",
+      "body": "As the formula at the top of this guide shows, the total is only ever words against pace. The timer runs as you type and edit — there is no separate submit — and draws the total as a bar against a mark at your target, with a smaller bar for each part, so you can see whether the hook, the demo or the CTA is the one to cut.",
       "steps": [
         {
           "title": "Set the target and the pace",

@@ -60,7 +60,7 @@ export default function HomePage({ content, config }: NativeRouteProps) {
         {content.sections.filter((s) => s.id !== "closing").map((s) => (
           <section className="st-sec" key={s.id} id={s.id} aria-labelledby={`${s.id}-h`}>
             <h2 id={`${s.id}-h`}>{inline(s.title)}</h2>
-            {s.id === "how-it-calculates" || s.id === "what-is-not-counted" ? (
+            {s.id === "what-is-not-counted" ? (
               <details className="ss-faq-item st-deep">
                 <summary>{t.moreOptions}</summary>
                 <div className="ss-faq-answer">
@@ -80,11 +80,13 @@ export default function HomePage({ content, config }: NativeRouteProps) {
                   ) : null}
                 </div>
               </details>
-            ) : (
-              <>
-                {paras(s.body).map((p, j) => <p key={j}>{inline(p)}</p>)}
-                {s.items ? <ItemList items={s.items as Item[]} /> : null}
-                {s.steps ? <ItemList items={s.steps as Item[]} ordered /> : null}
+            ) : PICTURES[s.id] || s.table ? (
+              <div className="st-split">
+                <div>
+                  {paras(s.body).map((p, j) => <p key={j}>{inline(p)}</p>)}
+                  {s.items ? <ItemList items={s.items as Item[]} /> : null}
+                  {s.steps ? <ItemList items={s.steps as Item[]} ordered /> : null}
+                </div>
                 {s.table ? (
                   <div className="ss-scroll">
                     <table className="st-table">
@@ -95,16 +97,30 @@ export default function HomePage({ content, config }: NativeRouteProps) {
                       </tbody>
                     </table>
                   </div>
+                ) : (
+                  <figure className="st-figure">
+                    <img src={PICTURES[s.id]!.src} alt={PICTURES[s.id]!.alt} width={1200} height={800} loading="eager" fetchPriority="high" />
+                  </figure>
+                )}
+              </div>
+            ) : (
+              <>
+                {paras(s.body).map((p, j) => <p key={j}>{inline(p)}</p>)}
+                {s.items ? <ItemList items={s.items as Item[]} /> : null}
+                {s.steps ? <ItemList items={s.steps as Item[]} ordered /> : null}
+                {s.table ? (
+                  <div className="ss-scroll">
+                    <table className="st-table">
+                      <tbody>
+                        {(s.table as unknown as { rows: { cells: string[] }[] }).rows.map((r, j) => (
+                          <tr key={j}>{j === 0 ? r.cells.map((c) => <th key={c} scope="col">{c}</th>) : r.cells.map((c, k) => <td key={k}>{inline(c)}</td>)}</tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
                 ) : null}
               </>
             )}
-            {PICTURES[s.id] ? (
-              <figure className="st-figure">
-                {PICTURES[s.id].src === "/images/creator-phone-script.png"
-                ? <img src={PICTURES[s.id].src} alt={PICTURES[s.id].alt} width={1200} height={800} loading="eager" fetchPriority="high" />
-                : <img src={PICTURES[s.id].src} alt={PICTURES[s.id].alt} width={1200} height={800} loading="lazy" />}
-              </figure>
-            ) : null}
             {s.id === "closing" && ctas.length ? (
               <p className="st-closing-ctas">
                 {ctas.map((c) => <a key={c.href} className="st-btn st-btn-primary" href={c.href === "/" ? "#tool" : c.href}>{c.label}</a>)}

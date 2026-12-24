@@ -198,7 +198,7 @@ main { display: block; }
 .st-btn-quiet { background: transparent; color: var(--st-muted); text-decoration: underline; text-underline-offset: 3px; min-height: 44px; padding: 8px 12px; }
 .st-btn-quiet:hover { color: var(--st-stage-deep); background: var(--st-ground); }
 .st-btn-quiet:active { color: var(--st-ink); }
-.st-sample-note { color: var(--st-muted); font-size: 15px; margin-top: 12px; }
+.st-sample-note { color: var(--st-muted); font-size: 15px; margin-top: 12px; max-width: 72ch; }
 
 /* Result arrival: the figures enter when the result state lands. */
 .st[data-state="result"] .st-result > *, .st[data-state="error"] .st-result > * { animation: st-in 0.4s ease-out both; }
@@ -209,19 +209,21 @@ main { display: block; }
 @media (prefers-reduced-motion: reduce) { .st-result > * { animation: none !important; } .st-track-fill, .st-part-bar > span { transition: none; } }
 
 /* ---------- Sections below the tool ---------- */
-.st-lede { font-size: 19px; line-height: 1.6; color: var(--st-ink); padding: 44px 0 8px; max-width: 68ch; }
+.st-lede { font-size: 19px; line-height: 1.6; color: var(--st-ink); padding: 44px 0 8px; max-width: 62ch; }
 main .st-sec { padding: 44px 0; }
 main .st-sec h2 { font-size: clamp(24px, 2.4vw, 32px); margin-bottom: 14px; }
 main .st-sec h3 { font-size: 19px; margin: 20px 0 6px; }
-main .st-sec p { max-width: 68ch; margin-bottom: 10px; }
-main .st-sec ul, main .st-sec ol { padding-left: 1.3em; display: grid; gap: 8px; max-width: 68ch; margin: 12px 0; }
+main .st-sec p { max-width: 62ch; margin-bottom: 10px; }
+main .st-sec ul, main .st-sec ol { padding-left: 1.3em; display: grid; gap: 8px; max-width: 62ch; margin: 12px 0; }
 main .st-sec table { width: 100%; border-collapse: collapse; margin: 16px 0; background: var(--st-paper); border-radius: var(--st-radius-s); overflow: hidden; }
 main .st-sec th, main .st-sec td { text-align: left; padding: 10px 14px; vertical-align: top; }
-main .st-sec th { background: var(--st-ink); color: #fff; font-family: var(--font-display); font-size: 15px; }
+main .st-sec th { background: var(--st-ink); color: #fff; font-family: var(--font-display); font-size: 15px; white-space: nowrap; }
 main .st-sec tbody tr:nth-child(even) td { background: var(--st-ground); }
 .st-items li h3 { margin-top: 0; }
 .st-figure { margin: 20px 0 0; }
 .st-figure img { display: block; width: 100%; height: auto; border-radius: var(--st-radius); }
+.st-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px 48px; align-items: start; }
+.st-split > .st-figure, .st-split > .ss-scroll { margin: 0; }
 .st-closing-ctas { margin-top: 20px; }
 .st-back { padding: 8px 0 56px; }
 .st-back .st-btn { width: auto; }
@@ -238,17 +240,18 @@ main .st-sec tbody tr:nth-child(even) td { background: var(--st-ground); }
 /* ---------- Legal pages ---------- */
 .st-legal-head { padding: 48px 0 8px; }
 .st-legal-head h1 { font-size: clamp(32px, 4vw, 52px); margin-bottom: 12px; }
-.st-legal-head p { color: var(--st-muted); font-size: 18px; max-width: 68ch; }
+.st-legal-head p { color: var(--st-muted); font-size: 18px; max-width: 62ch; }
 .st-legal { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 48px; align-items: start; padding: 0 0 72px; }
 .st-legal > header { grid-column: 1 / -1; max-width: 760px; }
 .st-legal > header h1 { font-size: clamp(32px, 4vw, 52px); margin-bottom: 12px; }
-.st-legal > header p { color: var(--st-muted); font-size: 18px; }
+.st-legal > header p { color: var(--st-muted); font-size: 18px; max-width: 62ch; }
 .st-toc { position: sticky; top: 24px; }
 .st-toc h2 { font-size: 15px; margin-bottom: 8px; }
 .st-toc ol { list-style: none; padding: 0; margin: 0; display: grid; gap: 2px; }
 .st-toc a { display: block; padding: 6px 10px; border-radius: 8px; color: var(--st-muted); text-decoration: none; font-size: 15px; }
 .st-toc a:hover { background: var(--st-paper); color: var(--st-stage-deep); }
-.st-legal-body { max-width: 72ch; }
+.st-legal-body { max-width: 62ch; }
+.st-legal-body p, .st-legal-body li, .st-legal-body figcaption { max-width: 75ch; }
 .st-legal-body section { padding-bottom: 32px; scroll-margin-top: 24px; }
 .st-legal-body h2 { font-size: 22px; margin-bottom: 10px; }
 .st-legal-body p { margin-bottom: 10px; }
@@ -286,6 +289,7 @@ main .st-sec tbody tr:nth-child(even) td { background: var(--st-ground); }
   .st-footer .ss-footer-groups { grid-template-columns: 1fr; gap: 20px; }
   .st-legal { grid-template-columns: 1fr; gap: 24px; }
   .st-toc { position: static; }
+  .st-split { grid-template-columns: 1fr; }
   .st-contact { grid-template-columns: 1fr; gap: 28px; }
   .st-sec, .st-lede, .st-back, .st-legal, .st-contact { width: calc(100% - 32px); }
 }
