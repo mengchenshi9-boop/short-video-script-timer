@@ -17,10 +17,6 @@ const PICTURES: Record<string, { src: string; alt: string }> = {
     src: "/images/creator-phone-script.png",
     alt: "A creator holding a phone in front of a camera, reading a script written out line by line.",
   },
-  "what-is-not-counted": {
-    src: "/images/silent-product-shot.png",
-    alt: "A phone on a tripod filming a product with nobody speaking: a shot with no words to time.",
-  },
 };
 
 type Item = string | { title?: string; body?: string; text?: string };
@@ -64,20 +60,44 @@ export default function HomePage({ content, config }: NativeRouteProps) {
         {content.sections.filter((s) => s.id !== "closing").map((s) => (
           <section className="st-sec" key={s.id} id={s.id} aria-labelledby={`${s.id}-h`}>
             <h2 id={`${s.id}-h`}>{inline(s.title)}</h2>
-            {paras(s.body).map((p, j) => <p key={j}>{inline(p)}</p>)}
-            {s.items ? <ItemList items={s.items as Item[]} /> : null}
-            {s.steps ? <ItemList items={s.steps as Item[]} ordered /> : null}
-            {s.table ? (
-              <div className="ss-scroll">
-                <table className="st-table">
-                  <tbody>
-                    {(s.table.rows as unknown as { cells: string[] }[]).map((r, j) => (
-                      <tr key={j}>{j === 0 ? r.cells.map((c) => <th key={c} scope="col">{c}</th>) : r.cells.map((c, k) => <td key={k}>{inline(c)}</td>)}</tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-            ) : null}
+            {s.id === "how-it-calculates" || s.id === "what-is-not-counted" ? (
+              <details className="ss-faq-item st-deep">
+                <summary>{t.moreOptions}</summary>
+                <div className="ss-faq-answer">
+                  {paras(s.body).map((p, j) => <p key={j}>{inline(p)}</p>)}
+                  {s.items ? <ItemList items={s.items as Item[]} /> : null}
+                  {s.steps ? <ItemList items={s.steps as Item[]} ordered /> : null}
+                  {s.table ? (
+                    <div className="ss-scroll">
+                      <table className="st-table">
+                        <tbody>
+                          {(s.table.rows as unknown as { cells: string[] }[]).map((r, j) => (
+                            <tr key={j}>{j === 0 ? r.cells.map((c) => <th key={c} scope="col">{c}</th>) : r.cells.map((c, k) => <td key={k}>{inline(c)}</td>)}</tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  ) : null}
+                </div>
+              </details>
+            ) : (
+              <>
+                {paras(s.body).map((p, j) => <p key={j}>{inline(p)}</p>)}
+                {s.items ? <ItemList items={s.items as Item[]} /> : null}
+                {s.steps ? <ItemList items={s.steps as Item[]} ordered /> : null}
+                {s.table ? (
+                  <div className="ss-scroll">
+                    <table className="st-table">
+                      <tbody>
+                        {(s.table.rows as unknown as { cells: string[] }[]).map((r, j) => (
+                          <tr key={j}>{j === 0 ? r.cells.map((c) => <th key={c} scope="col">{c}</th>) : r.cells.map((c, k) => <td key={k}>{inline(c)}</td>)}</tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                ) : null}
+              </>
+            )}
             {PICTURES[s.id] ? (
               <figure className="st-figure">
                 {PICTURES[s.id].src === "/images/creator-phone-script.png"

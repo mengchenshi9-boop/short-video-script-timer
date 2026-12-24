@@ -68,7 +68,9 @@ export default function ScriptTimer({ t, sample, sampleTarget }: Props) {
               ))}
             </div>
           </fieldset>
-          <div className="st-pace">
+          <details className="st-more">
+            <summary>{t.moreOptions}</summary>
+            <div className="st-pace">
             <label className="st-box-label" htmlFor="st-wpm">{t.wpmLabel}</label>
             <div className="st-pace-row">
               {PACES.map((v) => (
@@ -77,7 +79,8 @@ export default function ScriptTimer({ t, sample, sampleTarget }: Props) {
               <input id="st-wpm" className="st-input" type="number" inputMode="numeric" min={30} max={400} data-tool-input="wpm" aria-label={`${t.wpmLabel} (${t.wpmUnit})`} aria-invalid={invalid || undefined} aria-describedby="st-wpm-hint" value={custom} placeholder={t.wpmPlaceholder} onChange={(e) => { setCustom(e.target.value); go(); }} />
             </div>
             <p className={invalid ? "st-hint st-hint-warn" : "st-hint"} id="st-wpm-hint">{paceError}</p>
-          </div>
+            </div>
+          </details>
         </div>
 
         <div className="st-result" data-state={state} data-tool-output="" ref={outRef} aria-live="polite">

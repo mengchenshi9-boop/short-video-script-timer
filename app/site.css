@@ -127,6 +127,17 @@ main { display: block; }
 .st-chip input:checked + span { color: #fff; }
 .st-chip input:focus-visible, .st-chip-btn:focus-visible { outline: 3px solid var(--st-stage); outline-offset: 2px; }
 
+.st-more { margin-top: 4px; }
+.st-more summary {
+  cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
+  font-weight: 700; font-size: 15px; color: var(--st-ink);
+  padding: 8px 0; min-height: 44px; list-style: none;
+}
+.st-more summary::-webkit-details-marker { display: none; }
+.st-more summary::before { content: "▸"; font-size: 12px; transition: transform 150ms ease-out; }
+.st-more[open] summary::before { transform: rotate(90deg); }
+.st-more summary:hover { color: var(--st-stage-deep); }
+.st-more[open] summary { margin-bottom: 8px; }
 .st-pace { display: grid; gap: 6px; }
 .st-pace-row { display: grid; grid-template-columns: repeat(3, auto) 140px; gap: 8px; }
 .st-input {

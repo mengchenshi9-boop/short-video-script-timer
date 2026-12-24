@@ -25,6 +25,7 @@ const primary = {
   targetLabel: "Target length",
   secondsShort: "{n} s",
   wpmLabel: "Speaking pace",
+  moreOptions: "More options",
   wpmUnit: "words per minute",
   wpmPlaceholder: "wpm",
   wordsOne: "{n} word",
