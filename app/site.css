@@ -36,9 +36,10 @@ a:hover { color: var(--st-stage); }
 button, input, textarea, select { font: inherit; color: inherit; }
 :focus-visible { outline: 3px solid var(--st-ink); outline-offset: 2px; border-radius: 4px; }
 
-/* One content edge for header, sections and footer. */
+/* One content edge for header, sections and footer: the kit's feature line. */
 main { display: block; }
-.st-sec, .st-lede, .st-back, .st-legal, .st-contact { width: min(1120px, calc(100% - 40px)); margin: 0 auto; box-sizing: border-box; }
+.st-sec, .st-lede, .st-back, .st-legal, .st-contact { inline-size: min(1120px, 100% - 2 * var(--ss-gutter, 16px)); margin-inline: auto; }
+@media (max-width: 640px) { .st-sec, .st-lede, .st-back, .st-legal, .st-contact { inline-size: calc(100% - 2 * var(--ss-gutter, 16px)); } }
 
 /* ---------- Skip link ---------- */
 .st-skip {
@@ -50,7 +51,6 @@ main { display: block; }
 
 /* ---------- Header ---------- */
 .st-header { background: var(--st-paper); }
-.st-header .ss-header-inner, .st-header > div { width: min(1120px, calc(100% - 40px)); margin: 0 auto; box-sizing: border-box; }
 .st-header a:not(.st-brand) {
   color: var(--st-ink); text-decoration: none; font-weight: 600;
   padding: 8px 14px; border-radius: 999px; min-height: 44px; display: inline-flex; align-items: center;
@@ -63,7 +63,6 @@ main { display: block; }
 
 /* ---------- Footer ---------- */
 .st-footer { background: var(--st-ink); color: #e9e4dc; margin-top: 0; }
-.st-footer .ss-footer-inner, .st-footer > div { width: min(1120px, calc(100% - 40px)); margin: 0 auto; box-sizing: border-box; }
 .st-footer .ss-footer-groups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
 .st-footer h2, .st-footer h3 { font-size: 15px; font-weight: 700; margin-bottom: 10px; color: #fff; }
 .st-footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
@@ -73,6 +72,7 @@ main { display: block; }
 .st-footer .ss-footer-small a { color: #d8d1c7; }
 
 /* ---------- Home first screen: the stage ---------- */
+.st-home > .st-stage { grid-column: full; }
 .st-stage { background: var(--st-stage); color: #fff; }
 .st-stage h1 { color: #fff; font-size: clamp(24px, 2.8vw, 38px); text-align: center; padding: 28px 20px 18px; width: min(900px, 100%); margin: 0 auto; box-sizing: border-box; }
 .st { width: min(1040px, calc(100% - 32px)); margin: 0 auto; padding: 0 0 48px; box-sizing: border-box; }
@@ -128,6 +128,8 @@ main { display: block; }
 .st-input[aria-invalid="true"] { border-color: var(--st-over); color: var(--st-over); background: #fdf3f2; }
 .st-hint { color: var(--st-muted); font-size: 15px; }
 .st-hint[data-error] { color: var(--st-over); font-weight: 600; }
+.st-hint-warn { color: var(--st-over); font-weight: 600; }
+.st-output-hint { margin: 0; }
 
 /* Result: the target-length track is the timer's signature. */
 .st-result { display: grid; gap: 14px; border-radius: 14px; background: var(--st-ground); padding: 20px; box-sizing: border-box; min-height: 220px; align-content: start; }

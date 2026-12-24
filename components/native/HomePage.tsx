@@ -5,9 +5,9 @@ import ScriptTimer from "./ScriptTimer";
 import type { NativeRouteProps } from "./registry";
 
 const SAMPLE = {
-  hook: "Stop scrolling if your hooks always flop. The first line is the whole video, because most people leave before the second one.",
-  demo: "This timer splits your script into three parts and shows the speaking time for each one. Paste your hook, your demo and your call to action into the boxes. Pick how long the video should run. The bar shows how much of that length your words take. Each box counts its words, skips stage directions in brackets and leaves out short shouted captions. Change the speaking pace if you talk fast or slow. Cut lines until the bar lands on the mark. Read it aloud once to check, because the timer estimates and your voice decides. When the bar turns red you are over, so cut the demo first. When there is room left, add one more reason to stay.",
-  cta: "If this saved you a retake, follow for the next one and drop your hook length in the comments.",
+  hook: "Stop scrolling if your hooks always flop. The first three seconds decide whether anyone watches the rest of your video.",
+  demo: "Here is the middle of the script, where you show the thing and keep the viewer with you. Paste your draft into this box and watch the timer count the words line by line. Any stage direction you write in square brackets or parentheses is skipped, because you never say it out loud on camera. Change the target length with the chips above and the whole track moves with it. Type your own words per minute and every figure updates at once. When the total runs long, cut from this middle part first, because a hook and a call to action are harder to shorten than a demo that rambles.",
+  cta: "Save this timer, paste your next draft, and trim the hook before you hit record on your next short video.",
 };
 const SAMPLE_TARGET = 60;
 

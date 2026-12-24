@@ -30,7 +30,7 @@ export default function ScriptTimer({ t, sample, sampleTarget }: Props) {
     [runs, text, target, pace.wpm],
   );
   const invalid = pace.ok === false;
-  const state = runs === 0 ? "idle" : invalid ? "error" : "result";
+  const state = runs === 0 ? "idle" : "result";
 
   useEffect(() => {
     if (runs && outRef.current) outRef.current.scrollIntoView({ block: "nearest", behavior: "smooth" });
@@ -45,7 +45,7 @@ export default function ScriptTimer({ t, sample, sampleTarget }: Props) {
   const scale = timing ? Math.max(timing.target, timing.seconds) || 1 : 1;
 
   return (
-    <div className="st st-tool" data-tool="script-segment-timer" data-capability="script-segment-timer" data-operation="time" data-state={state} data-error={invalid ? pace.reason : undefined} data-task-reason={invalid ? pace.reason : undefined}>
+    <div className="st st-tool" data-tool="script-segment-timer" data-capability="script-segment-timer" data-operation="time" data-state={state}>
       <div className="st-grid">
         <div className="st-inputs">
           {PARTS.map((part, i) => (
@@ -76,7 +76,7 @@ export default function ScriptTimer({ t, sample, sampleTarget }: Props) {
               ))}
               <input id="st-wpm" className="st-input" type="number" inputMode="numeric" min={30} max={400} data-tool-input="wpm" aria-label={`${t.wpmLabel} (${t.wpmUnit})`} aria-invalid={invalid || undefined} aria-describedby="st-wpm-hint" value={custom} placeholder={t.wpmPlaceholder} onChange={(e) => { setCustom(e.target.value); go(); }} />
             </div>
-            <p className="st-hint" id="st-wpm-hint" data-error={invalid || undefined}>{paceError}</p>
+            <p className={invalid ? "st-hint st-hint-warn" : "st-hint"} id="st-wpm-hint">{paceError}</p>
           </div>
         </div>
 
@@ -85,6 +85,7 @@ export default function ScriptTimer({ t, sample, sampleTarget }: Props) {
             <p className="st-idle">{t.idleHint}</p>
           ) : (
             <>
+              {paceError ? <p className="st-hint st-hint-warn st-output-hint">{paceError}</p> : null}
               <div className="st-track" role="img" aria-label={`${t.trackLabel}: ${timing.clock} / ${clock(timing.target)}`}>
                 <span className="st-track-fill" style={{ width: `${(100 * Math.min(timing.seconds, timing.target)) / scale}%` }} />
                 {timing.seconds > timing.target ? <span className="st-track-over" style={{ left: `${(100 * timing.target) / scale}%`, width: `${(100 * (timing.seconds - timing.target)) / scale}%` }} /> : null}
