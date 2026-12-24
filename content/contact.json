@@ -43,6 +43,11 @@
       "id": "what-to-expect",
       "title": "What happens next",
       "body": "Your message lands in this site's own database and is read by the owner. Messages are kept until the matter is closed and then deleted. Write in English if you can so the reply is quick."
+    },
+    {
+      "id": "back-to-the-tool",
+      "title": "Back to the timer",
+      "body": "A timing that checks out? [Time your next script](/#tool) — the tool is on the home page, and the [script timing guide](/guide/) explains how each figure is worked out."
     }
   ],
   "schema": {

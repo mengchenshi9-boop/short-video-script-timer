@@ -24,10 +24,11 @@ const PICTURES: Record<string, { src: string; alt: string }> = {
 };
 
 type Item = string | { title?: string; body?: string; text?: string };
+export type { Item };
 
 const paras = (body: string) => body.split(/\n\s*\n/).filter(Boolean);
 
-function ItemList({ items, ordered }: { items: readonly Item[]; ordered?: boolean }) {
+export function ItemList({ items, ordered }: { items: readonly Item[]; ordered?: boolean }) {
   const Tag = ordered ? "ol" : "ul";
   return (
     <Tag className="st-items">

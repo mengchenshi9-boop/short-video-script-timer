@@ -45,6 +45,16 @@
       "lastModified": "2026-12-24"
     },
     {
+      "path": "/guide/",
+      "contentKey": "guide",
+      "title": "Script Timing Guide: the Formula, the Example and the Table",
+      "description": "How the Short Video Script Timer works out each part's time: the formula, a worked example, the words-per-length table and what is not counted.",
+      "index": true,
+      "canonical": "/guide/",
+      "navLabel": "Guide",
+      "routeArchetype": "article_guide"
+    },
+    {
       "path": "/contact/",
       "contentKey": "contact",
       "title": "Contact Short Video Script Timer",
@@ -157,6 +167,10 @@
     {
       "label": "Timer",
       "href": "/"
+    },
+    {
+      "label": "Guide",
+      "href": "/guide/"
     }
   ],
   "navGroups": [],
@@ -809,6 +823,10 @@
     {
       "title": "Site",
       "links": [
+        {
+          "label": "Guide",
+          "href": "/guide/"
+        },
         {
           "label": "Contact",
           "href": "/contact/"

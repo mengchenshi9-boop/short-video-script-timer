@@ -54,7 +54,7 @@ export default function ContactPage({ content, config }: NativeRouteProps) {
         </header>
         <div className="st-contact-grid">
           <div className="st-legal-body">
-            {content.sections.map((sec, i) => (
+            {content.sections.filter((sec) => (sec as { id?: string }).id !== "back-to-the-tool").map((sec, i) => (
               <section className="st-sec" id={(sec as { id?: string }).id ?? undefined} key={i}>
                 {(sec as { title?: string }).title ? <h2>{(sec as { title?: string }).title}</h2> : null}
                 {sec.body ? paras(sec.body) : null}
@@ -72,6 +72,12 @@ export default function ContactPage({ content, config }: NativeRouteProps) {
             <p className={failed ? "st-status is-error" : "st-status"} data-shipsite-status role="status" aria-live="polite">{status}</p>
           </form>
         </div>
+        {content.sections.filter((sec) => (sec as { id?: string }).id === "back-to-the-tool").map((sec, i) => (
+          <section className="st-sec" id={(sec as { id?: string }).id ?? undefined} key={`close-${i}`}>
+            {(sec as { title?: string }).title ? <h2>{(sec as { title?: string }).title}</h2> : null}
+            {sec.body ? paras(sec.body) : null}
+          </section>
+        ))}
       </main>
       <SiteFooter config={config} />
     </>
