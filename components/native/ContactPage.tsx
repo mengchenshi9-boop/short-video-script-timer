@@ -9,7 +9,6 @@ import type { NativeRouteProps } from "./registry";
 
 export default function ContactPage({ content, config }: NativeRouteProps) {
   const t = uiStringsFor(config.language || "en");
-  const s = content.sections[0];
   const [status, setStatus] = useState("");
   const [failed, setFailed] = useState(false);
   const [busy, setBusy] = useState(false);
@@ -54,14 +53,15 @@ export default function ContactPage({ content, config }: NativeRouteProps) {
           <p>{inline(content.heroText)}</p>
         </header>
         <div className="st-contact-grid">
-          {s ? (
-            <div className="st-legal-body">
-              <section className="st-sec">
-                {s.body ? paras(s.body) : null}
-                {s.items ? <ul className="st-items">{s.items.map((x, j) => <li key={j}>{typeof x === "string" ? inline(x) : inline((x as { text?: string }).text ?? "")}</li>)}</ul> : null}
+          <div className="st-legal-body">
+            {content.sections.map((sec, i) => (
+              <section className="st-sec" id={(sec as { id?: string }).id ?? undefined} key={i}>
+                {(sec as { title?: string }).title ? <h2>{(sec as { title?: string }).title}</h2> : null}
+                {sec.body ? paras(sec.body) : null}
+                {sec.items ? <ul className="st-items">{sec.items.map((x, j) => <li key={j}>{typeof x === "string" ? inline(x) : inline((x as { text?: string }).text ?? (x as { body?: string }).body ?? "")}</li>)}</ul> : null}
               </section>
-            </div>
-          ) : null}
+            ))}
+          </div>
           <form data-shipsite-contact className="st-form" onSubmit={submit} aria-busy={busy || undefined}>
             <label htmlFor="c-email">{t.contactEmail}</label>
             <input id="c-email" type="email" name="email" required maxLength={254} autoComplete="email" disabled={busy} />

@@ -43,7 +43,7 @@ const primary = {
   loadExample: "Load example",
   undoExample: "Undo sample",
   sampleLabel: "Sample",
-  sampleNote: "A 150-word script at 150 words per minute. Load it, then change the length or pace to see the figures move.",
+  sampleNote: "About one minute of speech at a 150 WPM pace. Load it, then change the length or pace to see the figures move.",
   trackLabel: "Script length against the target",
   partTime: "{time}",
   clear: "Clear",

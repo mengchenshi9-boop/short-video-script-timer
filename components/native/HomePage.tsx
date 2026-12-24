@@ -60,7 +60,7 @@ export default function HomePage({ content, config }: NativeRouteProps) {
 
         {content.heroText ? <p className="st-lede">{inline(content.heroText)}</p> : null}
 
-        {content.sections.map((s) => (
+        {content.sections.filter((s) => s.id !== "closing").map((s) => (
           <section className="st-sec" key={s.id} id={s.id} aria-labelledby={`${s.id}-h`}>
             <h2 id={`${s.id}-h`}>{inline(s.title)}</h2>
             {paras(s.body).map((p, j) => <p key={j}>{inline(p)}</p>)}
@@ -79,7 +79,9 @@ export default function HomePage({ content, config }: NativeRouteProps) {
             ) : null}
             {PICTURES[s.id] ? (
               <figure className="st-figure">
-                <img src={PICTURES[s.id].src} alt={PICTURES[s.id].alt} width={1200} height={800} loading="lazy" />
+                {PICTURES[s.id].src === "/images/creator-phone-script.png"
+                ? <img src={PICTURES[s.id].src} alt={PICTURES[s.id].alt} width={1200} height={800} loading="eager" fetchPriority="high" />
+                : <img src={PICTURES[s.id].src} alt={PICTURES[s.id].alt} width={1200} height={800} loading="lazy" />}
               </figure>
             ) : null}
             {s.id === "closing" && ctas.length ? (
@@ -103,6 +105,17 @@ export default function HomePage({ content, config }: NativeRouteProps) {
             </div>
           </section>
         ) : null}
+        {content.sections.filter((s) => s.id === "closing").map((s) => (
+          <section className="st-sec" key={s.id} id={s.id} aria-labelledby={`${s.id}-h`}>
+            <h2 id={`${s.id}-h`}>{inline(s.title)}</h2>
+            {paras(s.body).map((p, j) => <p key={j}>{inline(p)}</p>)}
+            {s.id === "closing" && ctas.length ? (
+              <p className="st-closing-ctas">
+                {ctas.map((c) => <a key={c.href} className="st-btn st-btn-primary" href={c.href === "/" ? "#tool" : c.href}>{c.label}</a>)}
+              </p>
+            ) : null}
+          </section>
+        ))}
 
       </main>
       <SiteFooter config={config} />

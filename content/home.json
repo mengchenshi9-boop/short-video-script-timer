@@ -2,7 +2,7 @@
   "title": "Short Video Script Timer: Time Your Hook, Demo and CTA",
   "description": "Paste your hook, demo and CTA and see how long each takes and how far your script is from its target length. Free, no sign-up, in your browser.",
   "h1": "Short Video Script Timer",
-  "heroText": "Paste your hook, demo and call to action into the three boxes and each one shows its word count and speaking time, with the total set against your target length. It is free, needs no sign-up, and runs in your browser: your script is never uploaded or saved, as the [privacy policy](/privacy/) explains. The figure is an estimate to help you trim or add words before you record, not a stopwatch. If a result looks wrong, [tell us](/contact/) what you pasted and what you expected.",
+  "heroText": "Paste your script in and see how long each part takes and how far the whole is from your target length. It is free, needs no sign-up, and runs in your browser: your script is never uploaded or saved, as the [privacy policy](/privacy/) explains. The figure is an estimate to help you trim or add words before you record, not a stopwatch. If a result looks wrong, [tell us](/contact/) what you pasted and what you expected.",
   "ctas": [
     {
       "label": "Time my script",
@@ -14,7 +14,7 @@
     {
       "id": "what-it-is",
       "title": "What it times",
-      "body": "This short video script timer is for creators who write a TikTok script, a YouTube Shorts script or an Instagram Reels script and want to know which part runs long before hitting record. Paste your hook into box 1, the demo into box 2 and the call to action into box 3: each box shows its own word count and speaking time, and the timer shows how the three together measure against the video length you picked. Whole-script timers count one pasted block; this one splits the script so you can see which segment to cut.",
+      "body": "This short video script timer is for creators who write a TikTok script, a YouTube Shorts script or an Instagram Reels script and want to know which part runs long before hitting record. Whole-script timers count one pasted block; this one splits the script so you can see which segment to cut.",
       "items": [
         {
           "title": "Hook",
@@ -37,8 +37,16 @@
     {
       "id": "how-it-calculates",
       "title": "How the time is worked out",
-      "body": "Time in seconds = words ÷ speaking speed × 60, the same formula other timers publish. Speaking speed is your words per minute (WPM). Pick the video length with the target chips (15, 30, 60 or 90 seconds) and the speaking speed with the pace buttons: Slow 120, Normal 150, Fast 180, or type your own measured WPM into the number field (anything from 30 to 400). The timer runs as you type and edit — there is no separate submit. Under the inputs it draws the total as a bar against a mark at your target, and says plainly what to do about a miss: 158 words for a 60-second video at 150 WPM reads \"8 words over (0:03)\", while a 144-word script reads \"6 words to add (0:02)\". Exactly on target reads \"Just right\". Each part gets its own smaller bar so you can see whether the hook, the demo or the CTA is the one to cut.",
+      "body": "Time in seconds = words ÷ speaking speed × 60, the same formula other timers publish. Speaking speed is your words per minute (WPM). The timer runs as you type and edit — there is no separate submit — and draws the total as a bar against a mark at your target, with a smaller bar for each part, so you can see whether the hook, the demo or the CTA is the one to cut.",
       "steps": [
+        {
+          "title": "Set the target and the pace",
+          "body": "Pick the video length with the target chips (15, 30, 60 or 90 seconds) and the speaking speed with the pace buttons: Slow 120, Normal 150, Fast 180, or type your own measured WPM into the number field (anything from 30 to 400)."
+        },
+        {
+          "title": "Read the verdict",
+          "body": "The timer says plainly what to do about a miss: 158 words for a 60-second video at 150 WPM reads \"8 words over (0:03)\", while a 144-word script reads \"6 words to add (0:02)\". Exactly on target reads \"Just right\"."
+        },
         {
           "title": "Read the example",
           "body": "A 150-word script at 150 WPM takes 60 seconds. At a slower 120 WPM the same words take 75 seconds, so the pace you choose matters as much as the word count."
@@ -123,17 +131,17 @@
     {
       "id": "closing",
       "title": "Ready to check your script?",
-      "body": "Not sure how it reads? [Load the sample script](#tool) into the three boxes, watch the total land on 1:00 against the 60-second target, then clear it and paste your own hook, demo and CTA — the time updates as you cut."
+      "body": "Not sure how it reads? [Load the sample script](#tool) into the three boxes, watch the total land on 1:00, then clear it and paste your own hook, demo and CTA — the time updates as you cut."
     }
   ],
   "faq": [
     {
       "question": "How do I find my own speaking speed?",
-      "answer": "Record yourself reading about 200 words at your normal pace and note the seconds. Divide the words by the minutes: 200 words in 80 seconds is 150 words per minute. Use that number as your pace; a test read suits you better than any preset."
+      "answer": "Record yourself reading about 200 words at your normal pace and note the seconds. Divide the words by the minutes: 200 words in 80 seconds is about 150 WPM. Use that number as your pace; a test read suits you better than any preset."
     },
     {
       "question": "How close is the estimate to a real take?",
-      "answer": "Expect a gap of a few seconds either way on a 60-second script. Do one timed read aloud before you record for real, and if it runs long, cut from the demo first, since that is usually the longest part."
+      "answer": "Expect a gap of a few seconds either way on a one-minute script. Do one timed read aloud before you record for real, and if it runs long, cut from the demo first, since that is usually the longest part."
     },
     {
       "question": "Why does another timer give a different length for the same script?",
@@ -184,7 +192,7 @@
             "name": "How do I find my own speaking speed?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Record yourself reading about 200 words at your normal pace and note the seconds. Divide the words by the minutes: 200 words in 80 seconds is 150 words per minute. Use that number as your pace; a test read suits you better than any preset."
+              "text": "Record yourself reading about 200 words at your normal pace and note the seconds. Divide the words by the minutes: 200 words in 80 seconds is about 150 WPM. Use that number as your pace; a test read suits you better than any preset."
             }
           },
           {
@@ -192,7 +200,7 @@
             "name": "How close is the estimate to a real take?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Expect a gap of a few seconds either way on a 60-second script. Do one timed read aloud before you record for real, and if it runs long, cut from the demo first, since that is usually the longest part."
+              "text": "Expect a gap of a few seconds either way on a one-minute script. Do one timed read aloud before you record for real, and if it runs long, cut from the demo first, since that is usually the longest part."
             }
           },
           {
