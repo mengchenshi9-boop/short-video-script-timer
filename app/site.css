@@ -192,9 +192,9 @@ main { display: block; }
 .st-btn-primary:hover { background: var(--st-stage-deep); border-color: var(--st-stage-deep); color: #fff; }
 .st-btn-primary:active { background: #8f3303; border-color: #8f3303; }
 .st-btn-primary[aria-disabled="true"] { background: #e6c9b6; border-color: #e6c9b6; color: #5c3a26; cursor: not-allowed; }
-.st-btn-sample { background: #fff; border-color: var(--st-ink); color: var(--st-ink); }
-.st-btn-sample:hover { background: var(--st-ground); border-color: var(--st-stage-deep); color: var(--st-stage-deep); }
-.st-btn-sample:active { background: var(--st-stage-soft); border-color: var(--st-stage); }
+.st-btn-sample { background: var(--st-stage); border-color: var(--st-stage); color: #fff; }
+.st-btn-sample:hover { background: var(--st-stage-deep); border-color: var(--st-stage-deep); color: #fff; }
+.st-btn-sample:active { background: #8f3303; border-color: #8f3303; }
 .st-btn-quiet { background: transparent; color: var(--st-muted); text-decoration: underline; text-underline-offset: 3px; min-height: 44px; padding: 8px 12px; }
 .st-btn-quiet:hover { color: var(--st-stage-deep); background: var(--st-ground); }
 .st-btn-quiet:active { color: var(--st-ink); }
