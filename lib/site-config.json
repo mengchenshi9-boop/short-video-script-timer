@@ -851,5 +851,8 @@
       ]
     }
   ],
-  "footerNote": "Short Video Script Timer is an independent site run by its owner. It is not affiliated with TikTok, YouTube or Instagram. Its timings are estimates to help you plan, not a stopwatch."
+  "footerNote": "Short Video Script Timer is an independent site run by its owner. It is not affiliated with TikTok, YouTube or Instagram. Its timings are estimates to help you plan, not a stopwatch.",
+  "analyticsTags": {
+    "ga4": "G-78VW4XVZ0V"
+  }
 }
