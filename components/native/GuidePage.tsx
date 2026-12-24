@@ -18,8 +18,8 @@ export default function GuidePage({ content, config }: NativeRouteProps) {
         </header>
 
         {content.sections.map((s) => (
-          <section className="st-sec" key={s.id} id={s.id} aria-labelledby={`${s.id}-h`}>
-            <h2 id={`${s.id}-h`}>{inline(s.title)}</h2>
+          <section className="st-sec" key={s.id} id={s.id} aria-labelledby={s.title ? `${s.id}-h` : undefined}>
+            {s.title ? <h2 id={`${s.id}-h`}>{inline(s.title)}</h2> : null}
             {paras(s.body).map((p, j) => <p key={j}>{inline(p)}</p>)}
             {s.items ? <ItemList items={s.items as Item[]} /> : null}
             {s.steps ? <ItemList items={s.steps as Item[]} ordered /> : null}
