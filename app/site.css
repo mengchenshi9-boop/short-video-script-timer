@@ -38,7 +38,7 @@ button, input, textarea, select { font: inherit; color: inherit; }
 
 /* One content edge for header, sections and footer: the kit's feature line. */
 main { display: block; }
-.st-sec, .st-lede, .st-back, .st-legal, .st-contact { inline-size: min(1120px, 100% - 2 * var(--ss-gutter, 16px)); margin-inline: auto; }
+.st-sec, .st-lede, .st-back, .st-legal, .st-contact { inline-size: min(var(--ss-feature, 1200px), 100% - 2 * var(--ss-gutter, 16px)); margin-inline: auto; }
 @media (max-width: 640px) { .st-sec, .st-lede, .st-back, .st-legal, .st-contact { inline-size: calc(100% - 2 * var(--ss-gutter, 16px)); } }
 
 /* ---------- Skip link ---------- */
@@ -75,7 +75,7 @@ main { display: block; }
 .st-home > .st-stage { grid-column: full; }
 .st-stage { background: var(--st-stage); color: #fff; }
 .st-stage h1 { color: #fff; font-size: clamp(24px, 2.8vw, 38px); text-align: center; padding: 28px 20px 18px; width: min(900px, 100%); margin: 0 auto; box-sizing: border-box; }
-.st { width: min(1040px, calc(100% - 32px)); margin: 0 auto; padding: 0 0 48px; box-sizing: border-box; }
+.st { width: min(var(--ss-feature, 1200px), calc(100% - 2 * var(--ss-gutter, 16px))); margin: 0 auto; padding: 0 0 48px; box-sizing: border-box; }
 .st-tool {
   background: var(--st-paper); color: var(--st-ink); border-radius: var(--st-radius);
   padding: 24px;

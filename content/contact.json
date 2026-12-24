@@ -8,7 +8,7 @@
     {
       "id": "what-to-write",
       "title": "What to write about",
-      "body": "Include the details named here so a message can be acted on without a second round of questions.",
+      "body": "The form below takes your email address and a message; press Send and the status line under the button confirms the message was stored. Include the details named here so a message can be acted on without a second round of questions.",
       "items": [
         {
           "title": "A timing that looks wrong",
@@ -42,7 +42,7 @@
     {
       "id": "what-to-expect",
       "title": "What happens next",
-      "body": "Messages are kept until the matter is closed and then deleted. Write in English if you can so the reply is quick."
+      "body": "Your message lands in this site's own database and is read by the owner. Messages are kept until the matter is closed and then deleted. Write in English if you can so the reply is quick."
     }
   ],
   "schema": {

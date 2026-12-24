@@ -14,7 +14,7 @@
     {
       "id": "what-it-is",
       "title": "What it times",
-      "body": "This short video script timer is for creators who write a TikTok script, a YouTube Shorts script or an Instagram Reels script and want to know which part runs long before hitting record. It differs from the familiar whole-script timers.",
+      "body": "This short video script timer is for creators who write a TikTok script, a YouTube Shorts script or an Instagram Reels script and want to know which part runs long before hitting record. Paste your hook into box 1, the demo into box 2 and the call to action into box 3: each box shows its own word count and speaking time, and the timer shows how the three together measure against the video length you picked. Whole-script timers count one pasted block; this one splits the script so you can see which segment to cut.",
       "items": [
         {
           "title": "Hook",
@@ -37,7 +37,7 @@
     {
       "id": "how-it-calculates",
       "title": "How the time is worked out",
-      "body": "Time in seconds = words ÷ speaking speed × 60, the same formula other timers publish. Speaking speed is your words per minute (WPM).",
+      "body": "Time in seconds = words ÷ speaking speed × 60, the same formula other timers publish. Speaking speed is your words per minute (WPM). Pick the video length with the target chips (15, 30, 60 or 90 seconds) and the speaking speed with the pace buttons: Slow 120, Normal 150, Fast 180, or type your own measured WPM into the number field (anything from 30 to 400). The timer runs as you type and edit — there is no separate submit. Under the inputs it draws the total as a bar against a mark at your target, and says plainly what to do about a miss: 158 words for a 60-second video at 150 WPM reads \"8 words over (0:03)\", while a 144-word script reads \"6 words to add (0:02)\". Exactly on target reads \"Just right\". Each part gets its own smaller bar so you can see whether the hook, the demo or the CTA is the one to cut.",
       "steps": [
         {
           "title": "Read the example",
@@ -104,7 +104,7 @@
     {
       "id": "what-is-not-counted",
       "title": "What is left out",
-      "body": "Only the words you will say aloud count toward the time. Three things stay outside the figure.",
+      "body": "Only the words you will say aloud count toward the time. The counter skips anything in [square brackets] or (parentheses) before it counts, and three things stay outside the figure.",
       "items": [
         {
           "title": "Stage directions",
@@ -123,7 +123,7 @@
     {
       "id": "closing",
       "title": "Ready to check your script?",
-      "body": "Paste the three parts above and watch the time change as you cut."
+      "body": "Not sure how it reads? [Load the sample script](#tool) into the three boxes, watch the total land on 1:00 against the 60-second target, then clear it and paste your own hook, demo and CTA — the time updates as you cut."
     }
   ],
   "faq": [
