@@ -8,7 +8,7 @@
   --st-muted: #5b554d;
   --st-line: #cfc9bf;
   --st-edge: #8a8175;
-  --st-stage: #d9520a;
+  --st-stage: #c94a08;
   --st-stage-deep: #a83f04;
   --st-stage-soft: #fbe3d2;
   --st-ok: #1f6b3a;
@@ -123,7 +123,7 @@ main { display: block; }
 }
 .st-chip input:hover, .st-chip-btn:hover { border-color: var(--st-ink); background: var(--st-ground); }
 .st-chip input:active, .st-chip-btn:active { background: var(--st-stage-soft); border-color: var(--st-stage); }
-.st-chip input:checked, .st-chip-btn[aria-pressed="true"] { background: var(--st-ink); border-color: var(--st-ink); }
+.st-chip input:checked, .st-chip-btn[aria-pressed="true"] { background: var(--st-ink); border-color: var(--st-ink); color: #fff; }
 .st-chip input:checked + span { color: #fff; }
 .st-chip input:focus-visible, .st-chip-btn:focus-visible { outline: 3px solid var(--st-stage); outline-offset: 2px; }
 
