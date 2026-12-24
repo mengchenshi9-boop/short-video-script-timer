@@ -45,17 +45,16 @@
           "body": "Write to us and we will tell you what we hold from you or delete it."
         }
       ]
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Privacy Policy",
-    "url": "https://site.example/privacy/",
-    "publisher": {
-      "@type": "Organization",
-      "@id": "https://site.example/#org",
-      "name": "Short Video Script Timer"
-    }
+    "name": "Privacy Policy"
   }
 }

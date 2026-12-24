@@ -1,47 +1,25 @@
 {
-  "title": "Cookie Policy | Short Video Script Timer",
-  "description": "Short Video Script Timer sets no advertising or tracking cookies. Here is what the site stores, what it counts, and how to clear it.",
-  "h1": "Cookie policy",
-  "heroText": "This site does not use advertising or tracking cookies and shows no consent banner, because there is nothing to consent to.",
+  "title": "Cookie Policy — Short Video Script Timer",
+  "description": "Cookie Policy for Short Video Script Timer: data practices, commitments, and how to reach the operator.",
+  "h1": "Cookie Policy",
+  "heroText": "This page states the cookie policy for Short Video Script Timer. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "what-the-site-sets",
-      "title": "What the site sets",
-      "body": "No cookie is stored by the timer. What you type stays in the page and disappears when you leave it.",
-      "items": [
-        {
-          "title": "Why none are needed",
-          "body": "The calculation runs in your browser and there is no login, so the site has nothing to remember about you between visits."
-        }
-      ]
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "what-is-measured",
-      "title": "What is counted without cookies",
-      "body": "Page loads and tool use are counted as anonymous totals. No identifier links a count to you or your device. Details are in the [privacy policy](/privacy/).",
-      "items": [
-        {
-          "title": "No consent needed",
-          "body": "Because nothing is stored on your device to measure you, the law's consent requirement does not apply."
-        }
-      ]
-    },
-    {
-      "id": "withdrawal",
-      "title": "Clearing this site's cookies",
-      "body": "If your browser holds anything from this site, remove it in your browser's settings for this site's data. The site then works exactly as before."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
     "name": "Cookie Policy",
-    "url": "https://site.example/cookies/",
-    "publisher": {
-      "@type": "Organization",
-      "@id": "https://site.example/#org",
-      "name": "Short Video Script Timer"
-    }
+    "dateModified": "2026-12-24"
   }
 }

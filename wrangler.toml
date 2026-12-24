@@ -37,6 +37,7 @@ enabled = true
 
 [env.preview.version_metadata]
 binding = "CF_VERSION_METADATA"
+# TODO owner: D1 database for this site (account at its D1 limit, 2026-12-24); see backend/site-api.mjs
 
 [env.preview.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-c45cf8bc-fc6-short-video-scr.shipsite-preview.dev"
@@ -57,7 +58,9 @@ enabled = true
 
 [env.production.version_metadata]
 binding = "CF_VERSION_METADATA"
+# TODO owner: D1 database for this site (account at its D1 limit, 2026-12-24); see backend/site-api.mjs
 
 [env.production.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-c45cf8bc-fc6-short-video-scr.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+
