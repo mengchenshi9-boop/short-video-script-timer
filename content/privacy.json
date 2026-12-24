@@ -1,0 +1,61 @@
+{
+  "title": "Privacy Policy | Short Video Script Timer",
+  "description": "What Short Video Script Timer keeps: nothing you type into the timer, only contact messages you send and anonymous usage counts. No tracking cookies.",
+  "h1": "Privacy policy",
+  "heroText": "Short Video Script Timer is run by its owner as an independent site. This page says what leaves your device, what is kept, and how to ask for a deletion.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-stays-in-your-browser",
+      "title": "What stays in your browser",
+      "body": "The script you type or paste into the timer is processed on your own device. It is never uploaded, stored or read by us.",
+      "items": [
+        {
+          "title": "Why we can do this",
+          "body": "The timing is a simple calculation that your browser runs itself, so there is no reason to send your text anywhere."
+        },
+        {
+          "title": "When you leave",
+          "body": "Closing or refreshing the page clears what you typed. Copy anything you want to keep first."
+        }
+      ]
+    },
+    {
+      "id": "what-we-keep",
+      "title": "What we keep",
+      "body": "Two kinds of information reach us.",
+      "items": [
+        {
+          "title": "Contact messages",
+          "body": "When you use the [contact form](/contact/), we keep your message, the reply address you give, and the date it was sent, to answer you."
+        },
+        {
+          "title": "Anonymous counts",
+          "body": "We count page loads and how often the tool is used, without cookies, account or device identifiers, to know whether the site is useful."
+        }
+      ]
+    },
+    {
+      "id": "your-rights",
+      "title": "Your choices",
+      "body": "You can use the whole site without an account or a sign-in. No advertising or tracking cookies are set.",
+      "items": [
+        {
+          "title": "See or delete a message",
+          "body": "Write to us and we will tell you what we hold from you or delete it."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacy Policy",
+    "url": "https://site.example/privacy/",
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://site.example/#org",
+      "name": "Short Video Script Timer"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "title": "Contact Short Video Script Timer",
+  "description": "Send a message to the maker of Short Video Script Timer: report a timing that looks wrong, ask for a feature, or request a deletion.",
+  "h1": "Contact us",
+  "heroText": "Write to us through the form on this page and your message reaches the owner of this site. Tell us what you were timing and what you expected, and we can answer properly.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "Include the details named here so a message can be acted on without a second round of questions.",
+      "items": [
+        {
+          "title": "A timing that looks wrong",
+          "body": "Paste the script text you used, the speaking speed and target length you chose, and the time you expected instead."
+        },
+        {
+          "title": "A feature you need",
+          "body": "Say which platform and video length you make, and what you wanted the tool to show."
+        },
+        {
+          "title": "A privacy request",
+          "body": "Say what you want removed. Scripts typed into the tool are never stored, so this covers contact messages you sent us."
+        }
+      ]
+    },
+    {
+      "id": "what-we-cannot-help-with",
+      "title": "What we cannot help with",
+      "body": "Some messages belong elsewhere.",
+      "items": [
+        {
+          "title": "Rewriting your script",
+          "body": "We do not edit, grade or generate scripts. The tool only shows how long yours runs."
+        },
+        {
+          "title": "Platform account problems",
+          "body": "Issues with a TikTok, YouTube or Instagram account go to that platform's own support. This site is independent and not affiliated with them."
+        }
+      ]
+    },
+    {
+      "id": "what-to-expect",
+      "title": "What happens next",
+      "body": "Messages are kept until the matter is closed and then deleted. Write in English if you can so the reply is quick."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contact Short Video Script Timer",
+    "url": "https://site.example/contact/",
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://site.example/#org",
+      "name": "Short Video Script Timer"
+    }
+  }
+}

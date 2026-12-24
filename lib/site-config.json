@@ -1,0 +1,825 @@
+{
+  "title": "Short Video Script Timer",
+  "description": "Time your hook, demo and CTA separately and see how far your script is from its target length. Free, no sign-up, runs in your browser.",
+  "brandName": "Short Video Script Timer",
+  "domain": "short-video-script-timer.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Short Video Script Timer: Time Your Hook, Demo and CTA",
+    "description": "Paste your hook, demo and CTA and see how long each takes and how far your script is from its target length. Free, no sign-up, in your browser.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Timer",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "bce64cdc0f323ec58ebf1b0f97e4b38844c0c519cc1106479736913f70b89fa9",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:8fef84df07116a88287ed68c132fa4ac2c88ba09da7ba8803e834cbd8d22aad4",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-24"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Contact Short Video Script Timer",
+    "description": "Send a message to the maker of Short Video Script Timer: report a timing that looks wrong, ask for a feature, or request a deletion.",
+    "index": false,
+    "canonical": "/contact/",
+    "navLabel": "Contact Short Video Script Timer",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:36d68eaf8c8276357a007060ba49c74a6d0a90666470372576f280bcb89c792d",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-24"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Privacy Policy | Short Video Script Timer",
+    "description": "What Short Video Script Timer keeps: nothing you type into the timer, only contact messages you send and anonymous usage counts. No tracking cookies.",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy Policy | Short Video Script Timer",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:839ebf70378b9fcf87ec6f4935ea0ee44fc77d56805c2df30cb840f9e86d5fca",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-24"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Terms of Use | Short Video Script Timer",
+    "description": "The terms for using Short Video Script Timer: a free estimate to help you plan a script, offered as is, with no affiliation to the platforms it names.",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "Terms of Use | Short Video Script Timer",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:b7fa4b61081e0c7300121c5dc31b039cf6a723d2a26c394a17c2b346955bd886",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-24"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Cookie Policy | Short Video Script Timer",
+    "description": "Short Video Script Timer sets no advertising or tracking cookies. Here is what the site stores, what it counts, and how to clear it.",
+    "index": false,
+    "canonical": "/cookies/",
+    "navLabel": "Cookie Policy | Short Video Script Timer",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:36eeb7e9e4ef740fac50b7ff6c4f5ba26204b8565bbecede232cdc56328dd68b",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-24"
+  }
+],
+  "nav": [
+  {
+    "label": "Timer",
+    "href": "/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#efece7",
+  "surface": "#ffffff",
+  "text": "#141210",
+  "accent": "#d9520a",
+  "font": "Figtree, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "",
+  "navigationModel": "",
+  "heroComposition": "",
+  "radiusFamily": "",
+  "buttonGeometry": "",
+  "surfaceTreatment": "",
+  "dataDisplay": "",
+  "iconLanguage": "",
+  "sectionSequence": [],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [
+    "",
+    "",
+    ""
+  ],
+  "typeScale": 1.45,
+  "headingWeight": 600,
+  "headingCase": "none",
+  "contentMeasure": 78,
+  "maxWidth": 1200,
+  "colors": {
+    "background": "#efece7",
+    "surface": "#ffffff",
+    "text": "#141210",
+    "accent": "#d9520a",
+    "secondary": "#a8201a",
+    "gradient": {
+      "angle": 150,
+      "from": "#ecdacc",
+      "to": "#e8bea5"
+    },
+    "font": "Figtree, sans-serif",
+    "headingFont": "Prompt, sans-serif"
+  },
+  "variantDefaults": {},
+  "aestheticDirection": "tangerine edit bench",
+  "customDialect": {
+    "space": {
+      "related": 1,
+      "group": 1.1,
+      "section": 1.15
+    },
+    "headingTracking": "-0.01em",
+    "displayFloorBoost": 1.05,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.8,
+      "distance": 0.5,
+      "ease": "ease-out"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "Your script, laid on the clock.",
+    "lede": "Paste your hook, demo and call to action and see how long each runs and how far you are from your target."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "hero",
+        "variant": "one compact title line on the tangerine stage; the lede is h",
+        "emphasis": "lead"
+      },
+      {
+        "type": "tool",
+        "variant": "edit bench: white card on the tangerine stage; the target-le",
+        "label": "Short Video Script Timer",
+        "capability": "script-segment-timer"
+      },
+      {
+        "type": "group",
+        "variant": "short answer on the content ground directly under the tool",
+        "children": [
+          {
+            "type": "prose",
+            "variant": "the page's intro paragraph only",
+            "emphasis": "lead"
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 7,
+            "children": [
+              {
+                "type": "cards",
+                "variant": "plain note blocks with the part name set in Prompt 600, no i",
+                "source": "what-it-is"
+              }
+            ]
+          },
+          {
+            "type": "media",
+            "variant": "square-cut library photograph to its column, caption at the",
+            "span": 5
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 6,
+            "children": [
+              {
+                "type": "prose",
+                "variant": "the formula set on its own line in large numerals",
+                "source": "how-it-calculates"
+              },
+              {
+                "type": "steps",
+                "variant": "plain numbered step, no circles",
+                "source": "how-it-calculates"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 6,
+            "children": [
+              {
+                "type": "table",
+                "variant": "words table: header 14px, figures tabular, one light row lin",
+                "source": "how-it-calculates"
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "three note blocks, the excluded line shown in monospace insi",
+                    "source": "what-is-not-counted"
+                  }
+                ]
+              },
+              {
+                "type": "media",
+                "variant": "square-cut library photograph, caption at the left edge",
+                "span": 6
+              }
+            ]
+          },
+          {
+            "type": "faq",
+            "variant": "question 17px semibold, answer directly under, no divider li"
+          },
+          {
+            "type": "actions",
+            "variant": "one line and one tangerine button with ink label to #tool",
+            "source": "closing"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one compact title line on the tangerine stage; the lede is h",
+          "emphasis": "lead"
+        },
+        {
+          "type": "tool",
+          "variant": "edit bench: white card on the tangerine stage; the target-le",
+          "label": "Short Video Script Timer",
+          "capability": "script-segment-timer"
+        },
+        {
+          "type": "group",
+          "variant": "short answer on the content ground directly under the tool",
+          "children": [
+            {
+              "type": "prose",
+              "variant": "the page's intro paragraph only",
+              "emphasis": "lead"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "plain note blocks with the part name set in Prompt 600, no i",
+                  "source": "what-it-is"
+                }
+              ]
+            },
+            {
+              "type": "media",
+              "variant": "square-cut library photograph to its column, caption at the",
+              "span": 5
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "the formula set on its own line in large numerals",
+                  "source": "how-it-calculates"
+                },
+                {
+                  "type": "steps",
+                  "variant": "plain numbered step, no circles",
+                  "source": "how-it-calculates"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "table",
+                  "variant": "words table: header 14px, figures tabular, one light row lin",
+                  "source": "how-it-calculates"
+                }
+              ]
+            },
+            {
+              "type": "row",
+              "children": [
+                {
+                  "type": "group",
+                  "span": 6,
+                  "children": [
+                    {
+                      "type": "cards",
+                      "variant": "three note blocks, the excluded line shown in monospace insi",
+                      "source": "what-is-not-counted"
+                    }
+                  ]
+                },
+                {
+                  "type": "media",
+                  "variant": "square-cut library photograph, caption at the left edge",
+                  "span": 6
+                }
+              ]
+            },
+            {
+              "type": "faq",
+              "variant": "question 17px semibold, answer directly under, no divider li"
+            },
+            {
+              "type": "actions",
+              "variant": "one line and one tangerine button with ink label to #tool",
+              "source": "closing"
+            },
+            {
+              "type": "footer"
+            }
+          ]
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "script-segment-timer",
+    "title": "Short Video Script Timer",
+    "jtbd": "In the browser, count spoken words in three textareas [data-part=hook|demo|cta] (a word is a whitespace-separated piece with a letter or digit; skip a line entirely inside [] or (), a line of 6 or fewer ALL-CAPS words, and a leading part la",
+    "inputs": [
+      {
+        "id": "hook",
+        "kind": "text",
+        "label": "Hook"
+      },
+      {
+        "id": "demo",
+        "kind": "text",
+        "label": "Demo"
+      },
+      {
+        "id": "cta",
+        "kind": "text",
+        "label": "CTA"
+      },
+      {
+        "id": "target",
+        "kind": "select",
+        "label": "Target length",
+        "options": [
+          {
+            "value": "15",
+            "label": "15 seconds"
+          },
+          {
+            "value": "30",
+            "label": "30 seconds"
+          },
+          {
+            "value": "60",
+            "label": "60 seconds"
+          },
+          {
+            "value": "90",
+            "label": "90 seconds"
+          }
+        ]
+      },
+      {
+        "id": "wpm",
+        "kind": "number",
+        "label": "Custom speaking speed (WPM)"
+      }
+    ],
+    "output": {
+      "label": "Timing per part, total and gap",
+      "description": "Per part: words and m:ss with a track fill; total words and m:ss; target words; words and seconds over or to add."
+    },
+    "acceptance": [
+      {
+        "id": "two-parts-with-direction",
+        "given": {
+          "hook": "HOOK: Stop scrolling if your hooks always flop.",
+          "demo": "[hold up the product]\nThis timer splits your script into three parts and shows the time for each.",
+          "target": "60"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "0:03"
+          },
+          {
+            "kind": "contains",
+            "value": "0:06"
+          },
+          {
+            "kind": "contains",
+            "value": "0:09"
+          },
+          {
+            "kind": "contains",
+            "value": "129 words to add"
+          },
+          {
+            "kind": "contains",
+            "value": "51 s under"
+          }
+        ],
+        "actions": [
+          {
+            "do": "click",
+            "target": "[data-wpm=\"150\"]"
+          },
+          {
+            "do": "wait",
+            "ms": 300
+          }
+        ]
+      },
+      {
+        "id": "load-example-on-target",
+        "given": {
+          "target": "60",
+          "wpm": "150"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "150 words"
+          },
+          {
+            "kind": "contains",
+            "value": "1:00"
+          },
+          {
+            "kind": "contains",
+            "value": "Just right"
+          },
+          {
+            "kind": "contains",
+            "value": "0:08"
+          },
+          {
+            "kind": "contains",
+            "value": "0:44"
+          }
+        ],
+        "actions": [
+          {
+            "do": "click",
+            "target": "Load example"
+          },
+          {
+            "do": "wait",
+            "ms": 300
+          }
+        ]
+      },
+      {
+        "id": "slower-pace",
+        "given": {
+          "demo": "Here is a quick demo of the script timer tool.\nEach line in this box has exactly ten words here.\nPaste your script here and see how long it takes.\nThe timer counts the words and skips the stage directions.\nThen it divides by the pace you have chosen here.\nThe result shows up as minutes and seconds on screen.\nYou can change the pace to match your own speaking.\nA slower pace means fewer words fit the same video.\nA faster pace lets you fit more before the end.\nCut from the demo first when your script runs long.\nLeave the last box empty if there is no ask.\nThe total is worked out once from all your words.\nNothing you type here is uploaded to any server today.\nRefresh the page and everything you typed is cleared out.\nThat is ten words on each of the fifteen lines.",
+          "target": "60",
+          "wpm": "120"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "1:15"
+          },
+          {
+            "kind": "contains",
+            "value": "30 words over"
+          },
+          {
+            "kind": "contains",
+            "value": "15 s over"
+          }
+        ]
+      },
+      {
+        "id": "caps-line-counted",
+        "given": {
+          "hook": "CUT TO CLOSE UP\nStop scrolling if your hooks always flop.\nI WANT YOU TO STOP AND WATCH THIS RIGHT NOW",
+          "target": "60",
+          "wpm": "150"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "17 words"
+          },
+          {
+            "kind": "contains",
+            "value": "0:07"
+          },
+          {
+            "kind": "contains",
+            "value": "133 words to add"
+          }
+        ]
+      },
+      {
+        "id": "invalid-custom-pace",
+        "given": {
+          "hook": "Stop scrolling.",
+          "target": "60",
+          "wpm": "500"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Enter a whole number from 30 to 400"
+          },
+          {
+            "kind": "contains",
+            "value": "0:01"
+          }
+        ]
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "The script is counted in the visitor's browser and never uploaded, stored or read."
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":["formula"],"requiresAuth":false,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": null,
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "ae76984b6d9db7d458c84eab2eb686f33f7d15ffc7cb7c2b7cefbdeeb1c31f2a",
+  "assetPlan": [
+  {
+    "path": "/images/silent-product-shot.png",
+    "subject": "A phone on a small tripod filming a product on a table with nobody speaking",
+    "purpose": "",
+    "alt": "A smartphone on a tripod filming a product on a table, no one in frame",
+    "source": "https://images.pexels.com/photos/15468076/pexels-photo-15468076.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/close-up-of-a-smartphone-attached-to-a-stabilizer-recording-a-green-background-15468076/",
+    "license": "pexels-license",
+    "attribution": "Javier Gonzalez via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "what-is-not-counted",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": "",
+    "caption": "A product shot with no talking adds time the script cannot count."
+  },
+  {
+    "path": "/images/creator-phone-script.png",
+    "subject": "A creator holding a phone and reading from a written script indoors in daylight",
+    "purpose": "",
+    "alt": "A person holding a phone and glancing at a script page before recording",
+    "source": "https://images.pexels.com/photos/8360447/pexels-photo-8360447.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/close-up-shot-of-a-smartphone-8360447/",
+    "license": "pexels-license",
+    "attribution": "Ron Lach via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "what-it-is",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": "",
+    "caption": "Most scripts get their timing checked in the minutes before the take."
+  },
+  {
+    "path": "/images/entities/words-15s.svg",
+    "subject": "15 seconds",
+    "purpose": "",
+    "alt": "15 seconds",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "words-15s",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/words-30s.svg",
+    "subject": "30 seconds",
+    "purpose": "",
+    "alt": "30 seconds",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "words-30s",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/words-60s.svg",
+    "subject": "60 seconds",
+    "purpose": "",
+    "alt": "60 seconds",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "words-60s",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#EFECE7;--surface:#FFFFFF;--text:#141210;--accent:#D9520A;--on-accent:#141210;--secondary:#A8201A;--muted:#5B554D;--radius:10px}\nhtml{background:var(--background)}\nbody{color:var(--text);font-variant-numeric:tabular-nums}\ntextarea,input,select{border:2px solid var(--text);border-radius:10px;background:var(--surface)}\ntextarea:hover,input:hover{background:#FBF8F4}\nbutton:focus-visible{outline:3px solid var(--text);outline-offset:2px}\nbutton{transition:background-color 150ms ease-out,color 150ms ease-out,opacity 150ms ease-out}\nbutton:active{background:var(--text);color:#fff}\nbutton[aria-pressed=\"true\"]{background:var(--accent);color:var(--on-accent)}\n[aria-disabled=\"true\"]{opacity:.55;cursor:not-allowed}\n[role=progressbar]>*{transition:width 160ms ease-out}\n@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "script-segment-timer"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Figtree:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Prompt:wght@400;700&display=swap"],
+  "ogImage": "/images/silent-product-shot.png",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Tool",
+    "links": [
+      {
+        "label": "Timer",
+        "href": "/"
+      }
+    ]
+  },
+  {
+    "title": "Site",
+    "links": [
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      }
+    ]
+  },
+  {
+    "title": "Legal",
+    "links": [
+      {
+        "label": "Privacy Policy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms of Use",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookie Policy",
+        "href": "/cookies/"
+      }
+    ]
+  }
+],
+  "footerNote": "Short Video Script Timer is an independent site run by its owner. It is not affiliated with TikTok, YouTube or Instagram. Its timings are estimates to help you plan, not a stopwatch."
+}

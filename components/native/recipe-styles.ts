@@ -1,0 +1,6 @@
+// The site's own visual recipe, written by the design stage and owned by the
+// site's engineer from then on. PageRenderer links it in every page's <head>.
+// The page's geometry is the platform's layout kit (app/frame.css); the site's
+// look is this recipe and the styles its engineer writes. Rules that fetch,
+// execute or cover the page are not allowed in it.
+export const recipeStyles: string = ":root{--background:#EFECE7;--surface:#FFFFFF;--text:#141210;--accent:#D9520A;--on-accent:#141210;--secondary:#A8201A;--muted:#5B554D;--radius:10px}\nhtml{background:var(--background)}\nbody{color:var(--text);font-variant-numeric:tabular-nums}\ntextarea,input,select{border:2px solid var(--text);border-radius:10px;background:var(--surface)}\ntextarea:hover,input:hover{background:#FBF8F4}\nbutton:focus-visible{outline:3px solid var(--text);outline-offset:2px}\nbutton{transition:background-color 150ms ease-out,color 150ms ease-out,opacity 150ms ease-out}\nbutton:active{background:var(--text);color:#fff}\nbutton[aria-pressed=\"true\"]{background:var(--accent);color:var(--on-accent)}\n[aria-disabled=\"true\"]{opacity:.55;cursor:not-allowed}\n[role=progressbar]>*{transition:width 160ms ease-out}\n@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}";

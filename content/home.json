@@ -1,0 +1,218 @@
+{
+  "title": "Short Video Script Timer: Time Your Hook, Demo and CTA",
+  "description": "Paste your hook, demo and CTA and see how long each takes and how far your script is from its target length. Free, no sign-up, in your browser.",
+  "h1": "Short Video Script Timer",
+  "heroText": "Paste your hook, demo and call to action into the three boxes and each one shows its word count and speaking time, with the total set against your target length. It is free, needs no sign-up, and runs in your browser: your script is never uploaded or saved, as the [privacy policy](/privacy/) explains. The figure is an estimate to help you trim or add words before you record, not a stopwatch. If a result looks wrong, [tell us](/contact/) what you pasted and what you expected.",
+  "ctas": [
+    {
+      "label": "Time my script",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-it-is",
+      "title": "What it times",
+      "body": "This short video script timer is for creators who write a TikTok script, a YouTube Shorts script or an Instagram Reels script and want to know which part runs long before hitting record. It differs from the familiar whole-script timers.",
+      "items": [
+        {
+          "title": "Hook",
+          "body": "Your opening lines: the problem, payoff or question that stops the scroll."
+        },
+        {
+          "title": "Demo",
+          "body": "The middle of the script, where you show or explain the thing."
+        },
+        {
+          "title": "CTA",
+          "body": "Your call to action: the one thing you want the viewer to do next."
+        },
+        {
+          "title": "Whole-script timers",
+          "body": "[Script Timer](https://scripttimer.app) times one pasted block as a whole, and [WordToTime](https://wordtotime.org) is built for talks and narration (both read 24 Dec 2026)."
+        }
+      ]
+    },
+    {
+      "id": "how-it-calculates",
+      "title": "How the time is worked out",
+      "body": "Time in seconds = words ÷ speaking speed × 60, the same formula other timers publish. Speaking speed is your words per minute (WPM).",
+      "steps": [
+        {
+          "title": "Read the example",
+          "body": "A 150-word script at 150 WPM takes 60 seconds. At a slower 120 WPM the same words take 75 seconds, so the pace you choose matters as much as the word count."
+        }
+      ],
+      "table": {
+        "caption": "Approximate words that fit a video length, rounded",
+        "columns": [
+          "Video length",
+          "120 WPM",
+          "150 WPM",
+          "180 WPM"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "15 seconds",
+              "30",
+              "38",
+              "45"
+            ],
+            "status": "working",
+            "recordKey": "words-15s",
+            "evidenceRefs": [
+              "ev_012"
+            ],
+            "observedAt": "2026-12-24",
+            "sourceUrl": "https://scripttimer.app/"
+          },
+          {
+            "cells": [
+              "30 seconds",
+              "60",
+              "75",
+              "90"
+            ],
+            "status": "working",
+            "recordKey": "words-30s",
+            "evidenceRefs": [
+              "ev_012"
+            ],
+            "observedAt": "2026-12-24",
+            "sourceUrl": "https://scripttimer.app/"
+          },
+          {
+            "cells": [
+              "60 seconds",
+              "120",
+              "150",
+              "180"
+            ],
+            "status": "working",
+            "recordKey": "words-60s",
+            "evidenceRefs": [
+              "ev_012"
+            ],
+            "observedAt": "2026-12-24",
+            "sourceUrl": "https://scripttimer.app/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "what-is-not-counted",
+      "title": "What is left out",
+      "body": "Only the words you will say aloud count toward the time. Three things stay outside the figure.",
+      "items": [
+        {
+          "title": "Stage directions",
+          "body": "Lines in [square brackets] or (parentheses), such as [hold up the product], are skipped. You write them for yourself, not for the camera."
+        },
+        {
+          "title": "Pauses and emphasis",
+          "body": "A breath, a look to camera or a slowed-down key sentence is not in the word count, so a real take runs a little longer."
+        },
+        {
+          "title": "Silent moments",
+          "body": "A product shot or an on-screen caption with no talking adds to the video without adding to the script."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "Ready to check your script?",
+      "body": "Paste the three parts above and watch the time change as you cut."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How do I find my own speaking speed?",
+      "answer": "Record yourself reading about 200 words at your normal pace and note the seconds. Divide the words by the minutes: 200 words in 80 seconds is 150 words per minute. Use that number as your pace; a test read suits you better than any preset."
+    },
+    {
+      "question": "How close is the estimate to a real take?",
+      "answer": "Expect a gap of a few seconds either way on a 60-second script. Do one timed read aloud before you record for real, and if it runs long, cut from the demo first, since that is usually the longest part."
+    },
+    {
+      "question": "Why does another timer give a different length for the same script?",
+      "answer": "Some count every word, including the directions you will never say aloud. This one skips them, so its figure is shorter whenever a script is heavy on directions."
+    },
+    {
+      "question": "My script is one block. Can I still use it?",
+      "answer": "Yes. Cut it where the opening ends and where the closing ask begins, then paste the three parts. If there is no closing ask yet, leave the third box empty and the total covers what you have."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://site.example/#tool",
+        "name": "Short Video Script Timer",
+        "url": "https://site.example/",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any",
+        "description": "Time a short video script by hook, demo and CTA and see how far it is from its target length.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://site.example/#org",
+          "name": "Short Video Script Timer"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://site.example/#site",
+        "url": "https://site.example/",
+        "name": "Short Video Script Timer",
+        "publisher": {
+          "@id": "https://site.example/#org"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://site.example/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I find my own speaking speed?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Record yourself reading about 200 words at your normal pace and note the seconds. Divide the words by the minutes: 200 words in 80 seconds is 150 words per minute. Use that number as your pace; a test read suits you better than any preset."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How close is the estimate to a real take?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Expect a gap of a few seconds either way on a 60-second script. Do one timed read aloud before you record for real, and if it runs long, cut from the demo first, since that is usually the longest part."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does another timer give a different length for the same script?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Some count every word, including the directions you will never say aloud. This one skips them, so its figure is shorter whenever a script is heavy on directions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "My script is one block. Can I still use it?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Cut it where the opening ends and where the closing ask begins, then paste the three parts. If there is no closing ask yet, leave the third box empty and the total covers what you have."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

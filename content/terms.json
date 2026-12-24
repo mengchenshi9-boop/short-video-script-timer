@@ -1,0 +1,62 @@
+{
+  "title": "Terms of Use | Short Video Script Timer",
+  "description": "The terms for using Short Video Script Timer: a free estimate to help you plan a script, offered as is, with no affiliation to the platforms it names.",
+  "h1": "Terms of use",
+  "heroText": "By using Short Video Script Timer you agree to these terms. They are short because the site is simple: a free calculation that runs in your browser.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "using-the-site",
+      "title": "Using the site",
+      "body": "The service is free and needs no account. It is provided as is, without a warranty of any kind.",
+      "items": [
+        {
+          "title": "The figure is an estimate",
+          "body": "Speaking times are a planning aid worked out from word count and pace. They do not replace a timed read of your own script."
+        },
+        {
+          "title": "No promised result",
+          "body": "We do not guarantee that a video will hit a length, get views or perform on any platform."
+        }
+      ]
+    },
+    {
+      "id": "acceptable-use",
+      "title": "Acceptable use",
+      "body": "Do not use the site in a way that harms it or other people.",
+      "items": [
+        {
+          "title": "No abuse",
+          "body": "No attempts to overload, disrupt or break the site, and no sending unlawful or harmful material through the contact form."
+        }
+      ]
+    },
+    {
+      "id": "changes-and-liability",
+      "title": "Changes and liability",
+      "body": "The site may change or stop at any time. To the extent the law allows, we are not liable for losses arising from its use.",
+      "items": [
+        {
+          "title": "Ending these terms",
+          "body": "Stop using the site if you do not agree with the terms. We may block anyone who breaks them from the contact form."
+        }
+      ]
+    },
+    {
+      "id": "independence",
+      "title": "Who we are and are not",
+      "body": "Short Video Script Timer is an independent site run by its owner. It is not affiliated with, endorsed by or sponsored by TikTok, YouTube, Instagram or any other brand named on the site, and those names belong to their owners."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Terms of Use",
+    "url": "https://site.example/terms/",
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://site.example/#org",
+      "name": "Short Video Script Timer"
+    }
+  }
+}

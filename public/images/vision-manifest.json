@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-24T00:26:00.844Z",
+  "assets": {
+    "/images/creator-phone-script.png": {
+      "path": "/images/creator-phone-script.png",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "A smartphone on a black gimbal filming a seated man in a patterned shirt, visible on the phone screen with a red record indicator; plain gray background.",
+      "subjectTags": [
+        "smartphone",
+        "gimbal",
+        "filming",
+        "creator",
+        "portrait",
+        "videography"
+      ],
+      "composition": "isolated-subject",
+      "textDensity": "none",
+      "qualityScore": 80,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-24T00:26:00.844Z",
+      "sourceEtag": "4b1a61358c909c24d2a519551a05f564"
+    },
+    "/images/silent-product-shot.png": {
+      "path": "/images/silent-product-shot.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "A smartphone mounted on a white handheld gimbal against a bright green background, screen showing a camera app aimed at an out-of-focus brown chair.",
+      "subjectTags": [
+        "smartphone",
+        "gimbal",
+        "camera app",
+        "green screen",
+        "videography",
+        "tripod"
+      ],
+      "composition": "isolated-subject",
+      "textDensity": "none",
+      "qualityScore": 85,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-24T00:26:00.844Z",
+      "sourceEtag": "65595c0d4fbe89a295752cd7a46330f6"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-24T00:26:00.844Z"
+  }
+}

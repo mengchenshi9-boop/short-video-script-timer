@@ -1,0 +1,16 @@
+{
+  "name": "Short Video Script Timer",
+  "short_name": "Short Video Script Timer",
+  "description": "Time your hook, demo and CTA separately and see how far your script is from its target length. Free, no sign-up, runs in your browser.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#efece7",
+  "theme_color": "#efece7",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}
