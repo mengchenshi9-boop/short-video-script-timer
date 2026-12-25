@@ -2,7 +2,7 @@
   "title": "How to Calculate Speaking Time: the Formula, a Self-Test and the Table",
   "description": "How to calculate speaking time for a script: the words ÷ WPM formula, how to measure your own pace, worked examples, a words-per-length table for 15 to 90 seconds, and what to cut when you are over.",
   "h1": "How to calculate speaking time",
-  "heroText": "Speaking time in seconds = words ÷ your speaking speed (WPM) × 60. Below: the formula in full, how to measure your own pace, worked examples, how many words fit 15 to 90 seconds, and what to cut when you are over. [Time your own script](/#tool) when you are done.",
+  "heroText": "The words-per-minute formula in full, how to measure your own pace, worked examples, how many words fit 15 to 90 seconds, and what to cut when you are over. [Time your own script](/#tool) when you are done.",
   "ctas": [
     {
       "href": "/#tool",
@@ -33,7 +33,7 @@
     {
       "id": "how-time-is-worked-out",
       "title": "How the time is worked out",
-      "body": "Time in seconds = words ÷ speaking speed × 60, the same formula other timers publish. Speaking speed is your words per minute (WPM). The timer runs as you type and edit (there is no separate submit) and draws the total as a bar against a mark at your target, with a smaller bar for each part, so you can see whether the hook, the demo or the CTA is the one to cut.",
+      "body": "The timer applies the formula from the last section as you type and edit (there is no separate submit) and draws the total as a bar against a mark at your target, with a smaller bar for each part, so you can see whether the hook, the demo or the CTA is the one to cut.",
       "steps": [
         {
           "title": "Set the target and the pace",
@@ -41,11 +41,11 @@
         },
         {
           "title": "Read the verdict",
-          "body": "The timer says plainly what to do about a miss: 158 words for a 60-second video at 150 WPM reads \"8 words over (0:03)\", while a 144-word script reads \"6 words to add (0:02)\". Exactly on target reads \"Just right\"."
+          "body": "The timer says plainly what to do about a miss: an over-target script reads \"8 words over (0:03)\", an under-target one reads \"6 words to add (0:02)\", and exactly on target reads \"Just right\"."
         },
         {
-          "title": "Read the example",
-          "body": "A 150-word script at 150 WPM takes 60 seconds. At a slower 120 WPM the same words take 75 seconds, so the pace you choose matters as much as the word count."
+          "title": "Check it against the table",
+          "body": "The words-per-length table below turns the same sum around: find your video length, read down your speed's column, and you have the word count to write to before you start."
         }
       ],
       "table": {
@@ -87,7 +87,21 @@
     {
       "id": "pace-self-test",
       "title": "Measure your own pace in two minutes",
-      "body": "The 150 WPM default is only a guess about you. One timed read replaces it with a number you can trust, and every later estimate gets sharper.\n\nRead any 100-word stretch of your own script aloud at the pace you would actually film (not a race, not a drawl) and start a stopwatch on the first word. Stop it on the last. Divide the words by the minutes: 100 words in 45 seconds is 100 ÷ (45 ÷ 60) = about 133 WPM; 40 seconds gives 150 WPM; 33 seconds puts you near 180.\n\nType your number into the timer's pace field and the whole page re-times against it: the total, the per-part bars and the words-over-or-under verdict all move with your real speed, so the estimate stops being an average of other people and becomes a measurement of you.",
+      "body": "The 150 WPM default is only a guess about you. One timed read replaces it with a number you can trust, and every later estimate gets sharper.",
+      "steps": [
+        {
+          "title": "Read and time",
+          "body": "Read any 100-word stretch of your own script aloud at the pace you would actually film (not a race, not a drawl), and stop the stopwatch on the last word."
+        },
+        {
+          "title": "Divide words by minutes",
+          "body": "100 words in 45 seconds is 100 ÷ (45 ÷ 60) = about 133 WPM; 40 seconds gives 150 WPM; 33 seconds puts you near 180."
+        },
+        {
+          "title": "Type it into the pace field",
+          "body": "The whole page re-times against your number: the total, the per-part bars and the words-over-or-under verdict all move with your real speed, so the estimate stops being an average of other people and becomes a measurement of you."
+        }
+      ],
       "table": {
         "caption": "What a timed 100-word read says about your pace",
         "columns": [
@@ -123,7 +137,25 @@
     {
       "id": "worked-example",
       "title": "A worked example: 180 words against a 60-second target",
-      "body": "Say you have written a 180-word script for a 60-second video and you read at 150 WPM.\n\nFirst the total: 180 ÷ 150 × 60 = 72 seconds. You are 12 seconds over, about 30 words too many for the target. The formula tells you the size of the miss, but not where it lives; that is what the parts are for.\n\nSplit the script the way the timer does. Suppose the hook is 40 words (16 seconds), the demo 110 words (44 seconds) and the CTA 30 words (12 seconds). The demo alone is three-quarters of the video, and it is the part nobody edits for length, so it is almost always the part that carries the overrun. Cut the demo to 80 words and you land at 150 words total: 60 seconds exactly.\n\nThe timer does this arithmetic continuously: paste the three parts into their boxes and each one's bar shows its share of the target while the verdict line reads \"30 words over (0:12)\", and \"Just right\" once you are back at 150."
+      "body": "Say you have written a 180-word script for a 60-second video and you read at 150 WPM. The formula tells you the size of the miss, but not where it lives; that is what the parts are for.",
+      "steps": [
+        {
+          "title": "Read the total",
+          "body": "180 ÷ 150 × 60 = 72 seconds. You are 12 seconds over, about 30 words too many for the target."
+        },
+        {
+          "title": "Split it the way the timer does",
+          "body": "Suppose the hook is 40 words (16 seconds), the demo 110 words (44 seconds) and the CTA 30 words (12 seconds). The demo alone is three-quarters of the video, and it is the part nobody edits for length, so it almost always carries the overrun."
+        },
+        {
+          "title": "Cut the part that carries it",
+          "body": "Cut the demo to 80 words and you land at 150 words total: 60 seconds exactly."
+        },
+        {
+          "title": "Let the timer do the arithmetic",
+          "body": "Paste the three parts into their boxes: each bar shows its share of the target while the verdict line reads \"30 words over (0:12)\", and \"Just right\" once you are back at 150."
+        }
+      ]
     },
     {
       "id": "words-per-length",
@@ -196,17 +228,42 @@
       "id": "what-to-cut",
       "title": "Over time? Cut in this order",
       "body": "When the verdict says you are over, trimming at random costs you the strongest lines. Work down this table and stop as soon as the number fits: every step after the first saves more words with less damage.",
-  "table": {
-    "caption": "The cut order, strongest first",
-    "rows": [
-      { "cells": ["Cut order", "Why it saves the most"] },
-      { "cells": ["1. Cut the demo first", "Extra setup, a second example, a detour you wrote at 2 a.m.: the demo is where scripts bloat, and because it is the longest part, cutting it shortens the video most."] },
-      { "cells": ["2. Tighten the hook, don't shrink it", "Take out throat-clearing (\"in this video I'm going to show you…\") but keep the problem or payoff: the first three seconds decide whether anyone stays."] },
-      { "cells": ["3. Leave the CTA alone", "Viewers need to be told what to do. A video that runs 2 seconds long beats one with no call to action."] },
-      { "cells": ["4. Keep 5–10 words of slack", "Pauses, emphasis and silent shots add time the word count cannot see, so stop a few words short of the target instead of exactly on it."] }
-    ]
-  }
-},
+      "table": {
+        "caption": "The cut order, strongest first",
+        "rows": [
+          {
+            "cells": [
+              "Cut order",
+              "Why it saves the most"
+            ]
+          },
+          {
+            "cells": [
+              "1. Cut the demo first",
+              "Extra setup, a second example, a detour you wrote at 2 a.m.: the demo is where scripts bloat, and because it is the longest part, cutting it shortens the video most."
+            ]
+          },
+          {
+            "cells": [
+              "2. Tighten the hook, don't shrink it",
+              "Take out throat-clearing (\"in this video I'm going to show you…\") but keep the problem or payoff: the first three seconds decide whether anyone stays."
+            ]
+          },
+          {
+            "cells": [
+              "3. Leave the CTA alone",
+              "Viewers need to be told what to do. A video that runs 2 seconds long beats one with no call to action."
+            ]
+          },
+          {
+            "cells": [
+              "4. Keep 5–10 words of slack",
+              "Pauses, emphasis and silent shots add time the word count cannot see, so stop a few words short of the target instead of exactly on it."
+            ]
+          }
+        ]
+      }
+    },
     {
       "id": "whole-script-timers",
       "title": "How this differs from a whole-script timer",
@@ -235,19 +292,19 @@
   "faq": [
     {
       "question": "How many words fit in a 60-second video?",
-      "answer": "A 60-second video at a normal 150 WPM holds about 150 spoken words: 60 ÷ 150 × 60 × 150 = 150. At a slower 120 WPM it is 120 words, at a fast 180 WPM up to 180."
+      "answer": "Find your video length and your speed in the words-per-length table above and read the cell where they meet. The timer's target chips use the same numbers as you type."
     },
     {
       "question": "How do I know my own speaking speed?",
-      "answer": "Read 100 words aloud at the pace you would film and time it with a stopwatch. 45 seconds means about 133 WPM, 40 seconds means 150 WPM. Type that number into the timer's pace field and every estimate uses your real speed."
+      "answer": "Use the two-minute self-test above: read a stretch of your script aloud at filming pace, time it, and divide words by minutes. Type the result into the pace field and every estimate uses your real speed."
     },
     {
       "question": "Which part of the script should I cut first?",
-      "answer": "Cut from the demo part first, then tighten the hook, and leave the CTA: viewers need to be told what to do. The timer's per-part bars show which part carries the most words."
+      "answer": "Work down the cut-order table above and stop as soon as the number fits. The timer's per-part bars show which part carries the most words while you edit."
     },
     {
       "question": "Does the estimate include pauses and silent moments?",
-      "answer": "A little longer. Pauses, emphasis and silent shots add time the word count cannot see, so treat the estimate as a floor and keep 5–10 words of slack under your target."
+      "answer": "A little longer. Pauses, emphasis and silent shots add time the word count cannot see, so treat the estimate as a floor rather than a stopwatch."
     }
   ],
   "schema": {
