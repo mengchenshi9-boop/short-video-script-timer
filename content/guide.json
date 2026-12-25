@@ -95,7 +95,7 @@
         },
         {
           "title": "Divide words by minutes",
-          "body": "100 words in 45 seconds is 100 ÷ (45 ÷ 60) = about 133 WPM; 40 seconds gives 150 WPM; 33 seconds puts you near 180."
+          "body": "Turn that stopwatch number into your pace: 45 seconds means about 133 WPM (100 ÷ (45 ÷ 60)); 40 seconds gives 150 WPM; 33 seconds puts you near 180."
         },
         {
           "title": "Type it into the pace field",
@@ -145,7 +145,7 @@
         },
         {
           "title": "Split it the way the timer does",
-          "body": "Suppose the hook is 40 words (16 seconds), the demo 110 words (44 seconds) and the CTA 30 words (12 seconds). The demo alone is three-quarters of the video, and it is the part nobody edits for length, so it almost always carries the overrun."
+          "body": "Suppose the hook is 40 words (16 seconds), the demo 110 words (44 seconds) and the CTA the last 30 (12 seconds). The demo alone is three-quarters of the video, and it is the part nobody edits for length, so it almost always carries the overrun."
         },
         {
           "title": "Cut the part that carries it",
@@ -153,7 +153,7 @@
         },
         {
           "title": "Let the timer do the arithmetic",
-          "body": "Paste the three parts into their boxes: each bar shows its share of the target while the verdict line reads \"30 words over (0:12)\", and \"Just right\" once you are back at 150."
+          "body": "Paste the three parts into their boxes: each bar shows its share of the target while the verdict line reads the overrun in words and seconds, and \"Just right\" once you are back at 150."
         }
       ]
     },
@@ -286,7 +286,7 @@
     {
       "id": "put-it-to-work",
       "title": "Put it to work",
-      "body": "That is the whole method: count the spoken words, time a 100-word read to get your WPM, then words ÷ WPM × 60 tells you the seconds, and the table above tells you what to aim for before you write a line. The [Short Video Script Timer](/#tool) runs the same formula on your hook, demo and CTA as you type, so paste your script in and watch the three parts settle against your target."
+      "body": "That is the whole method: count the spoken words, time yourself once to get your WPM, then words ÷ WPM × 60 tells you the seconds, and the table above tells you what to aim for before you write a line. The [Short Video Script Timer](/#tool) runs the same formula on your hook, demo and CTA as you type, so paste your script in and watch the three parts settle against your target."
     }
   ],
   "faq": [

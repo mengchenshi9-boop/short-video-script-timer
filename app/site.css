@@ -209,7 +209,7 @@ main { display: block; }
 @media (prefers-reduced-motion: reduce) { .st-result > * { animation: none !important; } .st-track-fill, .st-part-bar > span { transition: none; } }
 
 /* ---------- Sections below the tool ---------- */
-.st-lede { font-size: 19px; line-height: 1.6; color: var(--st-ink); padding: 44px 0 8px; max-width: 68ch; }
+.st-lede { font-size: 19px; line-height: 1.6; color: var(--st-ink); padding: 44px 0 8px; max-width: 880px; text-wrap: balance; }
 main .st-sec { padding: 44px 0; }
 main .st-sec h2 { font-size: clamp(24px, 2.4vw, 32px); margin-bottom: 14px; }
 main .st-sec h3 { font-size: 19px; margin: 20px 0 6px; }
@@ -241,7 +241,7 @@ main .st-sec tbody tr:nth-child(even) td { background: var(--st-ground); }
 /* ---------- Legal pages ---------- */
 .st-legal-head { padding: 48px 0 8px; }
 .st-legal-head h1 { font-size: clamp(32px, 4vw, 52px); margin-bottom: 12px; }
-.st-legal-head p { color: var(--st-muted); font-size: 18px; max-width: 68ch; }
+.st-legal-head p { color: var(--st-muted); font-size: 18px; max-width: 880px; text-wrap: balance; }
 .st-legal { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 48px; align-items: start; padding: 0 0 72px; }
 .st-legal > header { grid-column: 1 / -1; max-width: 760px; }
 .st-legal > header h1 { font-size: clamp(32px, 4vw, 52px); margin-bottom: 12px; }
