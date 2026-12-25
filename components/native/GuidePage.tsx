@@ -55,7 +55,7 @@ export default function GuidePage({ content, config }: NativeRouteProps) {
         {ctas.length ? (
           <section className="st-sec" id="closing" aria-labelledby="closing-h">
             <h2 id="closing-h">Time your own script</h2>
-            <p>The timer runs as you type on the home page — paste a hook, a demo and a CTA and read the verdict.</p>
+            <p>The timer runs as you type on the home page: paste a hook, a demo and a CTA and read the verdict.</p>
             <p className="st-closing-ctas">
               {ctas.map((c) => <a key={c.href} className="st-btn st-btn-primary" href={c.href === "/" ? "#tool" : c.href}>{c.label}</a>)}
             </p>

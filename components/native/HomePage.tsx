@@ -60,26 +60,35 @@ export default function HomePage({ content, config }: NativeRouteProps) {
         {content.sections.filter((s) => s.id !== "closing").map((s) => (
           <section className="st-sec" key={s.id} id={s.id} aria-labelledby={`${s.id}-h`}>
             <h2 id={`${s.id}-h`}>{inline(s.title)}</h2>
-            {s.id === "how-it-calculates" || s.id === "what-is-not-counted" ? (
-              <details className="ss-faq-item st-deep">
-                <summary>{t.moreOptions}</summary>
-                <div className="ss-faq-answer">
+            {s.id === "how-it-calculates" ? (
+              <>
+                {paras(s.body).map((p, j) => <p key={j}>{inline(p)}</p>)}
+                {s.table ? (
+                  <div className="ss-scroll">
+                    <table className="st-table">
+                      <tbody>
+                        {(s.table.rows as unknown as { cells: string[] }[]).map((r, j) => (
+                          <tr key={j}>{j === 0 ? r.cells.map((c) => <th key={c} scope="col">{c}</th>) : r.cells.map((c, k) => <td key={k}>{inline(c)}</td>)}</tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                ) : null}
+                <details className="ss-faq-item st-deep">
+                  <summary>{t.moreOptions}</summary>
+                  <div className="ss-faq-answer">
+                    {s.items ? <ItemList items={s.items as Item[]} /> : null}
+                    {s.steps ? <ItemList items={s.steps as Item[]} ordered /> : null}
+                  </div>
+                </details>
+              </>
+            ) : s.id === "what-it-is" ? (
+              <div className="st-two-col">
+                <div>
                   {paras(s.body).map((p, j) => <p key={j}>{inline(p)}</p>)}
-                  {s.items ? <ItemList items={s.items as Item[]} /> : null}
-                  {s.steps ? <ItemList items={s.steps as Item[]} ordered /> : null}
-                  {s.table ? (
-                    <div className="ss-scroll">
-                      <table className="st-table">
-                        <tbody>
-                          {(s.table.rows as unknown as { cells: string[] }[]).map((r, j) => (
-                            <tr key={j}>{j === 0 ? r.cells.map((c) => <th key={c} scope="col">{c}</th>) : r.cells.map((c, k) => <td key={k}>{inline(c)}</td>)}</tr>
-                          ))}
-                        </tbody>
-                      </table>
-                    </div>
-                  ) : null}
                 </div>
-              </details>
+                {s.items ? <ItemList items={s.items as Item[]} /> : null}
+              </div>
             ) : (
               <>
                 {paras(s.body).map((p, j) => <p key={j}>{inline(p)}</p>)}
