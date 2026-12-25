@@ -5,7 +5,7 @@ import type { NativeRouteProps } from "./registry";
 
 const paras = (body: string) => body.split(/\n\s*\n/).filter(Boolean);
 
-export default function GuidePage({ content, config }: NativeRouteProps) {
+export default function GuidePage({ content, config, route }: NativeRouteProps) {
   const ctas = content.ctas ?? [];
   return (
     <>
@@ -59,6 +59,11 @@ export default function GuidePage({ content, config }: NativeRouteProps) {
             <p className="st-closing-ctas">
               {ctas.map((c) => <a key={c.href} className="st-btn st-btn-primary" href={c.href === "/" ? "#tool" : c.href}>{c.label}</a>)}
             </p>
+            {route.path === "/guide/" ? (
+              <p>Planning to a fixed length instead? See <a href="/how-many-words-in-a-60-second-video/">how many words a 60-second video holds</a>, with the word-count table for 15 to 90 seconds.</p>
+            ) : (
+              <p>Want the full method rather than one length? The <a href="/guide/">speaking-time guide</a> covers the formula, a pace self-test and what to cut when you are over.</p>
+            )}
           </section>
         ) : null}
       </main>

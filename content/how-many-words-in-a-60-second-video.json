@@ -1,0 +1,78 @@
+{
+  "title": "How Many Words in a 60 Second Video? Answered by Pace",
+  "description": "A 60 second video holds 120–180 words depending on your speaking pace. See worked examples at each pace, then check your hook, demo and CTA in the timer.",
+  "h1": "How Many Words in a 60 Second Video?",
+  "heroText": "A 60 second video holds roughly 120–180 words of spoken script. Which end of that range you land on is decided by one thing: how fast you talk. Below you get the formula so the number is checkable, worked examples at each pace, and a way to check your own hook, demo and CTA against the clock. [Time your script](/#tool) when you have it drafted.",
+  "ctas": [
+    {
+      "label": "Check my script",
+      "href": "/#tool",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "the-answer-and-the-formula",
+      "title": "The answer, and the formula behind it",
+      "body": "A 60 second video holds roughly 120–180 words of spoken script. That is not a range picked at random: it is what falls out of the speaking-time formula once you fix the length and vary the pace.\n\nTime in seconds = words ÷ WPM × 60, where WPM is your words per minute. Turn it around to plan before you write: words = seconds ÷ 60 × WPM. For a 60-second target that simplifies to words = WPM. Speak at 120 words per minute and the video fits 120 words; at 180 it fits 180.\n\nSo the honest answer to \"how many words in a 60 second video\" is: whatever your own pace says. Treat 150 as a starting guess, not a standard — the section on [measuring your own WPM](/guide/) shows how to replace it with a number about you in two minutes."
+    },
+    {
+      "id": "pace-decides-the-count",
+      "title": "The word count belongs to your pace, not the video",
+      "body": "It is tempting to ask \"how many words is 60 seconds\" as if the video decides. It does not. The same 60-second recording comfortably holds different word counts depending on the speaker:\n\n- At a slow 120 WPM — deliberate, emphatic, room for pauses — 60 seconds fits about 120 words.\n- At a normal 150 WPM — conversational, the usual short-video pace — about 150 words.\n- At a fast 180 WPM — energetic, tightly cut delivery — about 180 words.\n\nAll three are real 60-second videos. That is why creators should pick a pace before writing a word: write 180 words, then discover you naturally speak at 120, and you have written 30 seconds too much. The order matters — pace first, then the target word count, then the script."
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples at the three pace presets",
+      "body": "The tool ships with three pace presets — Slow 120, Normal 150, Fast 180 — and the same canonical formula computes the target for each: target words = 60 ÷ 60 × WPM, rounded to whole words."
+    },
+    {
+      "id": "set-a-target-first",
+      "title": "Before writing, set a target word count",
+      "body": "The worked table turns planning into one decision: choose your target length (60 seconds), choose or measure your pace, and you have a number to write to. If you have not measured yourself, 150 words is the sensible default for a 60-second video.\n\nWriting to a number changes how drafting feels. A first draft that lands at 163 words against a target of 150 is not \"roughly the right length\" — it is 13 words over, and you know exactly how much to trim before you shoot. Without a target, trimming is guesswork: people cut a favourite line here, a transition there, and re-time by feel. With one, you can slice a sentence and know immediately whether you are done. The [speaking-time guide](/guide/) has more on what to cut when you are over."
+    },
+    {
+      "id": "check-your-own-script",
+      "title": "Check your own script, section by section",
+      "body": "Once the draft exists, the number you write to becomes the number you check against. Open the [Short Video Script Timer](/#tool), paste your hook, demo and CTA into their three boxes, pick the 60-second target and your pace, and each part shows its own word count, its own estimated time and how many words over or short it is.\n\nThat per-section view is the point. A whole-script timer can tell you a 170-word script is 20 words over at 150 WPM, but not where the overrun lives — and in practice it almost always lives in the demo, the part nobody edits for length. Seeing \"the hook is 5 words short, the demo is 18 over\" turns a vague feeling of \"too long\" into one specific edit.\n\nA worked pass, start to finish: you draft a 60-second script at your measured 150 WPM, so your target is 150 words. You paste the three parts in. The hook reads 35 words (14 seconds), the demo 95 words (38 seconds), the CTA 30 words (12 seconds) — 160 words, \"10 words over (0:04)\" in total, with the demo carrying the overrun. Cut two sentences from the demo, and the total reads \"Just right\" at 150."
+    },
+    {
+      "id": "counting-mistakes",
+      "title": "Three counting mistakes that skew a 60-second script",
+      "body": "A word count only predicts speaking time if it counts what will actually be said. Three things routinely inflate a draft's apparent length — know what to exclude so the number matches reality.",
+      "items": [
+        {
+          "title": "Stage directions",
+          "body": "Anything in [square brackets] or (parentheses) — [hold up the product], (beat) — is direction, not speech. The timer skips these before counting; if you are counting by hand, skip them too, or a direction-heavy script looks far longer than it plays."
+        },
+        {
+          "title": "Planned pauses and emphasis",
+          "body": "A held look to camera, a dramatic stop before the punchline, a slowed key sentence — these add seconds without adding words. If your script leans on them, budget fewer words than the table suggests, or your estimate will run short."
+        },
+        {
+          "title": "Breaths",
+          "body": "You breathe between sentences and phrases, and those fractions of a second add up across a 60-second read. They are unavoidable, which is another reason to leave a few words of slack rather than writing to the exact maximum."
+        }
+      ]
+    },
+    {
+      "id": "measure-your-pace",
+      "title": "Anchor the number to your own voice",
+      "body": "Every figure on this page assumes a pace. The presets are reasonable starting points, but the estimate sharpens dramatically when the WPM in the formula is yours. Read any 100-word stretch of your own script aloud at the pace you would actually film, time it, and divide: 100 words in 45 seconds is about 133 WPM; in 40 seconds, 150; in 33 seconds, 180. Type your own number into the timer's pace field — anything from 30 to 400 — and every estimate on the page re-times against you. The full self-test is in the [guide](/guide/)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does the number change for TikTok, YouTube Shorts or Instagram Reels?",
+      "answer": "No. The platforms differ in features, not in how fast a human speaks. A 60-second video fits 120–180 words wherever it plays; what varies between platforms is whether you get a full 60 seconds, so check the platform's own limit and set the timer's target to match."
+    },
+    {
+      "question": "What if I speak faster or slower than the presets?",
+      "answer": "Then the presets are the wrong column for you, and the fix is to measure your own WPM. Type your measured number into the timer's pace field and the target word count recalculates — the formula holds at any speed, not just 120 to 180."
+    },
+    {
+      "question": "Is the estimate exact?",
+      "answer": "No, and it is not meant to be a stopwatch. The word count is an aid that gets you close before filming; delivery, pauses and improvisation all move the real time. Treat the timer's figure as a strong first draft of the truth and read the script aloud, timed, as the authoritative check before you shoot."
+    }
+  ]
+}

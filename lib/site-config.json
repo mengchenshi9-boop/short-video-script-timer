@@ -161,9 +161,24 @@
       "copyContractRef": "copy:36eeb7e9e4ef740fac50b7ff6c4f5ba26204b8565bbecede232cdc56328dd68b",
       "verdict": "not_applicable",
       "lastModified": "2026-12-24"
+    },
+    {
+      "path": "/how-many-words-in-a-60-second-video/",
+      "contentKey": "how-many-words-in-a-60-second-video",
+      "role": "guide",
+      "title": "How Many Words in a 60 Second Video? Answered by Pace",
+      "description": "A 60 second video holds 120–180 words depending on your speaking pace. See worked examples at each pace, then check your hook, demo and CTA in the timer.",
+      "index": true,
+      "navLabel": "60-second word count",
+      "lastModified": "2026-12-25",
+      "canonical": "/how-many-words-in-a-60-second-video/"
     }
   ],
   "nav": [
+    {
+      "label": "60-second word count",
+      "href": "/how-many-words-in-a-60-second-video/"
+    },
     {
       "label": "Timer",
       "href": "/"

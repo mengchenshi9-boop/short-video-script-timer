@@ -160,7 +160,7 @@
     {
       "id": "words-per-length",
       "title": "How many words fit 15 to 90 seconds",
-      "body": "Work the formula backwards to plan before you write: words = seconds ÷ 60 × WPM. The table rounds to whole words and assumes a steady pace throughout: if you know from the self-test that you read faster or slower than 150, read your own column.",
+      "body": "Work the formula backwards to plan before you write: words = seconds ÷ 60 × WPM. The table rounds to whole words and assumes a steady pace throughout: if you know from the self-test that you read faster or slower than 150, read your own column. For the one length everyone asks about, see [how many words in a 60-second video](/how-many-words-in-a-60-second-video/), with the hook-demo-CTA split worked through word by word.",
       "table": {
         "caption": "Words that fit each video length at three speaking speeds",
         "columns": [
