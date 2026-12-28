@@ -45,6 +45,12 @@
         },
         {
           "title": "Read the verdict",
+          "hookEdit": {
+            "removed": "Today I’m going to show you how to",
+            "kept": "trim your script without losing the demo.",
+            "after": "Trim your script without losing the demo.",
+            "caption": "Cut the first eight words of the hook and leave the demo and CTA unchanged. The script drops from 158 to 150 words. At 150 WPM, that brings the estimated speaking time down from 63.2 to 60 seconds."
+          },
           "body": "The timer says plainly what to do about a miss: 158 words for a 60-second video at 150 WPM reads \"8 words over (0:03)\", while a 144-word script reads \"6 words to add (0:02)\". Exactly on target reads \"Just right\"."
         },
         {

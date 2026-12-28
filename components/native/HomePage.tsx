@@ -19,7 +19,8 @@ const PICTURES: Record<string, { src: string; alt: string }> = {
   },
 };
 
-type Item = string | { title?: string; body?: string; text?: string };
+type HookEdit = { removed: string; kept: string; after: string; caption: string };
+type Item = string | { title?: string; body?: string; text?: string; hookEdit?: HookEdit };
 export type { Item };
 
 const paras = (body: string) => body.split(/\n\s*\n/).filter(Boolean);
@@ -34,6 +35,21 @@ export function ItemList({ items, ordered }: { items: readonly Item[]; ordered?:
             {x.title ? <h3>{inline(x.title)}</h3> : null}
             {x.body ? paras(x.body).map((p, k) => <p key={k}>{inline(p)}</p>) : null}
             {x.text ? <p>{inline(x.text)}</p> : null}
+            {x.hookEdit ? (
+              <figure className="ss-stack">
+                <div className="ss-grid">
+                  <div>
+                    <strong>Before · 15 words</strong>
+                    <p>“<del>{x.hookEdit.removed}</del> {x.hookEdit.kept}”</p>
+                  </div>
+                  <div>
+                    <strong>After · 7 words</strong>
+                    <p>“{x.hookEdit.after}”</p>
+                  </div>
+                </div>
+                <figcaption>{x.hookEdit.caption}</figcaption>
+              </figure>
+            ) : null}
           </li>
         ),
       )}
